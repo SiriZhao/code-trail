@@ -15,9 +15,11 @@
 Student `a` scored zero. Student `c` has no entry yet. What will this print? **Pick an answer to see why.**
 
 ~~~python
-marks = {"a": 0, "b": None}
-print(marks.get("a", -1),
-      marks.get("c", -1))
+marks = {"a": 0,
+         "b": None}
+x = marks.get("a", -1)
+y = marks.get("c", -1)
+print(x, y)
 ~~~
 
 <p align="center"><a href="https://sirizhao.github.io/code-trail/learn/en/python/#pick-a"><picture><source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/SiriZhao/code-trail/5801e40c31352136bc70ffd2e2fa5865a9e8caa3/media/choice-a.png"><img src="https://raw.githubusercontent.com/SiriZhao/code-trail/5801e40c31352136bc70ffd2e2fa5865a9e8caa3/media/answer-a.png" width="31%" alt="A -1 -1"></picture></a> <a href="https://sirizhao.github.io/code-trail/learn/en/python/#pick-b"><picture><source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/SiriZhao/code-trail/5801e40c31352136bc70ffd2e2fa5865a9e8caa3/media/choice-b.png"><img src="https://raw.githubusercontent.com/SiriZhao/code-trail/5801e40c31352136bc70ffd2e2fa5865a9e8caa3/media/answer-b.png" width="31%" alt="B 0 -1"></picture></a> <a href="https://sirizhao.github.io/code-trail/learn/en/python/#pick-c"><picture><source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/SiriZhao/code-trail/5801e40c31352136bc70ffd2e2fa5865a9e8caa3/media/choice-c.png"><img src="https://raw.githubusercontent.com/SiriZhao/code-trail/5801e40c31352136bc70ffd2e2fa5865a9e8caa3/media/answer-c.png" width="31%" alt="C 0 None"></picture></a></p>

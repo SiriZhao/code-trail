@@ -46,9 +46,9 @@ Check the resit first, then the original. Inside the function, line up the two `
 ~~~python
 if resit is not None:
     return resit
-if original is not None:
-    return original
-return "ABS"
+if original is None:
+    return "ABS"
+return original
 ~~~
 
 Submit again. All **8 of 8** tests should pass. Why would `resit != 0` be a poor test of whether the student took the resit?

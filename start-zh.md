@@ -46,9 +46,9 @@
 ~~~python
 if resit is not None:
     return resit
-if original is not None:
-    return original
-return "ABS"
+if original is None:
+    return "ABS"
+return original
 ~~~
 
 重新提交，这次应通过 **8/8** 组测试。再想想，为什么 `resit != 0` 不能表达「参加了补考」？
