@@ -1,0 +1,202 @@
+name: Verified distribution
+on:
+  release:
+    types: [published]
+  workflow_dispatch:
+    inputs:
+      operation:
+        type: choice
+        options: [release, capture, check, restore]
+        default: release
+        description: Use release for verified tags. Other options are for the first cutover only.
+      inventory:
+        type: string
+        description: Fixed public inventory for the first cutover only
+        required: false
+      snapshot_run:
+        type: string
+        description: Capture run ID for first cutover check or restore only
+        required: false
+      tag:
+        description: Existing approved public tag or first cutover identifier
+        required: true
+        type: string
+      digest:
+        description: Expected SHA-256 of the approved public manifest
+        required: true
+        type: string
+
+permissions:
+  contents: read
+concurrency:
+  group: code-trail-production
+  cancel-in-progress: false
+jobs:
+  deploy:
+    if: >-
+      github.repository_id == '1445687160' && vars.CT_PAGES_ENABLED == 'yes' &&
+      ((github.event_name == 'release' && github.event.release.prerelease == false) ||
+      (github.ref == 'refs/heads/main' && github.event_name == 'workflow_dispatch' &&
+        inputs.operation == 'release' && inputs.inventory == '' && inputs.snapshot_run == '' &&
+        github.actor_id == github.repository_owner_id && github.triggering_actor == github.repository_owner))
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    env:
+      TAG: ${{ github.event.release.tag_name || inputs.tag }}
+      EXPECTED: ${{ inputs.digest }}
+    steps:
+      - name: Validate tag and release head
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          [[ "$TAG" =~ ^v[0-9]+\.[0-9]+\.[0-9]+(-rc\.[1-9][0-9]*)?$ ]]
+          tag_sha=$(gh api "repos/$GITHUB_REPOSITORY/git/ref/tags/$TAG" --jq .object.sha)
+          [[ "$tag_sha" =~ ^[a-f0-9]{40}$ ]]
+          if [[ "$GITHUB_EVENT_NAME" == release ]]; then
+            test "$(gh api "repos/$GITHUB_REPOSITORY/commits/main" --jq .sha)" = "$tag_sha"
+            test "$GITHUB_SHA" = "$tag_sha"
+            [[ "$TAG" != *-rc.* ]]
+          else
+            [[ "$EXPECTED" =~ ^[a-f0-9]{64}$ ]]
+          fi
+          echo "PUBLIC_SHA=$tag_sha" >> "$GITHUB_ENV"
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+          ref: ${{ env.PUBLIC_SHA }}
+      - name: Check public manifest and download the exact four attachments
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          test "$(git rev-parse HEAD)" = "$PUBLIC_SHA"
+          if [[ "$GITHUB_EVENT_NAME" == workflow_dispatch ]]; then
+            echo "$EXPECTED  distribution.json" | sha256sum -c -
+          fi
+          test "$(gh release view "$TAG" --json assets --jq '.assets | length')" = 4
+          gh release download "$TAG" --dir downloads
+          test "$(git ls-files | wc -l)" -eq 8
+          python3 -I verify.py "$TAG" --check-archives
+      - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf
+        with:
+          path: site
+          include-hidden-files: true
+          retention-days: 1
+      - name: Reject a superseded candidate
+        if: github.event_name == 'release'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: test "$(gh api "repos/$GITHUB_REPOSITORY/commits/main" --jq .sha)" = "$PUBLIC_SHA"
+      - uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346
+        id: deploy
+      - name: Verify public downloads and Pages without credentials
+        run: python3 -I verify.py "$TAG" --live
+
+  snapshot:
+    if: >-
+      github.event_name == 'workflow_dispatch' && github.repository_id == '1445687160' &&
+      github.event.repository.private == false && github.ref == 'refs/heads/main' &&
+      github.actor_id == '125785085' && github.triggering_actor == github.repository_owner &&
+      vars.CT_FIRST_RECOVERY == 'approved' &&
+      (inputs.operation == 'capture' || inputs.operation == 'check' ||
+        (inputs.operation == 'restore' && vars.CT_PAGES_ENABLED == 'yes'))
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    permissions:
+      contents: read
+      actions: read
+    env:
+      TAG: ${{ inputs.tag }}
+      EXPECTED: ${{ inputs.digest }}
+      SNAPSHOT: ${{ inputs.snapshot_run }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Check recovery identity before receiving files
+        env:
+          GH_TOKEN: ${{ github.token }}
+          OPERATION: ${{ inputs.operation }}
+        run: |
+          set -euo pipefail
+          test "$(gh api "repos/$GITHUB_REPOSITORY/commits/main" --jq .sha)" = "$GITHUB_SHA"
+          test "$(git ls-files | wc -l)" -eq 8
+          test "$TAG" = legacy-pages-50594243182
+          test "$EXPECTED" = 25100417ea87ae005150ac03c0a3ddec22ca5e834665d85ed9a8c5bf63e7ba8f
+          if [[ "$OPERATION" == capture ]]; then
+            test -z "$SNAPSHOT"
+          else
+            [[ "$SNAPSHOT" =~ ^[1-9][0-9]{0,18}$ ]]
+            gh api "repos/$GITHUB_REPOSITORY/actions/runs/$SNAPSHOT" |
+              jq -e --arg sha "$GITHUB_SHA" --arg run "$SNAPSHOT" '
+                (.id|tostring)==$run and .conclusion=="success" and .event=="workflow_dispatch" and
+                .actor.id==125785085 and .head_repository.id==1445687160 and .head_repository.private==false and
+                .head_sha==$sha and .head_branch=="main" and .path==".github/workflows/pages.yml"' >/dev/null
+            gh api "repos/$GITHUB_REPOSITORY/actions/runs/$SNAPSHOT/artifacts" |
+              jq -e '.total_count==1 and .artifacts[0].name=="before-first-cutover" and
+                .artifacts[0].expired==false and (.artifacts[0].size_in_bytes>0 and .artifacts[0].size_in_bytes<180000000)' >/dev/null
+          fi
+      - if: inputs.operation == 'capture'
+        run: python3 -I verify.py "$TAG" --first capture
+      - if: inputs.operation == 'capture'
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: before-first-cutover
+          path: site/
+          include-hidden-files: true
+          if-no-files-found: error
+          retention-days: 7
+          compression-level: 0
+      - if: inputs.operation != 'capture'
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333
+        with:
+          name: before-first-cutover
+          path: site
+          run-id: ${{ inputs.snapshot_run }}
+          github-token: ${{ github.token }}
+      - run: python3 -I verify.py "$TAG" --first check
+      - if: inputs.operation == 'restore'
+        uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf
+        with:
+          path: site
+          include-hidden-files: true
+          retention-days: 1
+  restore:
+    needs: snapshot
+    if: >-
+      github.event_name == 'workflow_dispatch' && inputs.operation == 'restore' &&
+      vars.CT_FIRST_RECOVERY == 'approved' && vars.CT_PAGES_ENABLED == 'yes' &&
+      github.actor_id == '125785085' && github.triggering_actor == github.repository_owner &&
+      github.ref == 'refs/heads/main' && github.repository_id == '1445687160'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Prevent rollback from an outdated review
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: test "$(gh api "repos/$GITHUB_REPOSITORY/commits/main" --jq .sha)" = "$GITHUB_SHA"
+      - uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346
+        id: deploy
+      - name: Verify restored public files without credentials
+        env:
+          TAG: ${{ inputs.tag }}
+          EXPECTED: ${{ inputs.digest }}
+        run: python3 -I verify.py "$TAG" --first live
