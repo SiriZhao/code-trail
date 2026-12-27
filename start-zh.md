@@ -2,6 +2,8 @@
 
 [码途首页](https://github.com/SiriZhao/code-trail) · [打开学习台](https://sirizhao.github.io/code-trail/?lang=zh) · [选课与选卷](https://github.com/SiriZhao/code-trail/blob/showcase/subjects-zh.md) · [English](https://github.com/SiriZhao/code-trail/blob/showcase/start-en.md)
 
+**第一次来？** [先改一句问候](https://github.com/SiriZhao/code-trail/blob/showcase/guides/zh/first-program.md) · [按目标选课](https://github.com/SiriZhao/code-trail/blob/showcase/guides/zh/choose.md) · [41 科自测卡](https://github.com/SiriZhao/code-trail/blob/showcase/cards-zh.md) · [下载实验册](https://raw.githubusercontent.com/SiriZhao/code-trail/6812ab0881e7daeb9a76f94e8ec4bd19dcf0a270/tutorial/first-lab-zh.pdf)
+
 正考 63 分，补考 0 分。登记时要用最新一次有记录的成绩。**如果程序给出了 63 分，错在哪儿？** 打开浏览器，跟着下面四步查明原因。每一步都可以单独练。
 
 ## 1 分钟 · 先猜输出
@@ -106,3 +108,5 @@ return original
 <a href="https://sirizhao.github.io/code-trail/?lang=zh"><img src="https://raw.githubusercontent.com/SiriZhao/code-trail/5801e40c31352136bc70ffd2e2fa5865a9e8caa3/media/home-zh.png" width="100%" alt="从学习台进入当前课程、备考中心和算法练习"></a>
 
 [选一门新课](https://sirizhao.github.io/code-trail/learn/) · [从编程第一周开始](https://sirizhao.github.io/code-trail/?lang=zh#/plans/first-week?language=python) · [获取程序和打印材料](https://github.com/SiriZhao/code-trail)
+
+[新手指南](https://github.com/SiriZhao/code-trail/blob/showcase/guides/zh/index.md) · [带一节上机课](https://github.com/SiriZhao/code-trail/blob/showcase/guides/zh/teach.md)

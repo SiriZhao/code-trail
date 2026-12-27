@@ -8,7 +8,87 @@
   <a href="https://github.com/SiriZhao/code-trail"><strong>中文</strong></a>
 </p>
 
-**CodeTrail** lets you run code, take timed mock exams and see where you lost points. It's free, with no sign-up. Switch between English and Chinese without losing your place.
+**CodeTrail (码途)** is a free place to practice programming in your browser. Read a short lesson, change a line of code and see what happens. When an exam is coming up, try a timed paper and find out exactly which step cost you points. **No account or installation needed.**
+
+**[Try C](https://sirizhao.github.io/code-trail/?lang=en#/courses/chapter-1)** · [Try Python](https://sirizhao.github.io/code-trail/?lang=en#/practice/python-read-1) · [Lab PDF](https://raw.githubusercontent.com/SiriZhao/code-trail/6812ab0881e7daeb9a76f94e8ec4bd19dcf0a270/tutorial/first-lab-en.pdf)
+
+## Make it say hello
+
+You can start without knowing how GitHub works. Open [lesson one](https://sirizhao.github.io/code-trail/?lang=en#/courses/chapter-1). There’s already a small C program in the box. **Your only job is to change one word.**
+
+<a href="https://sirizhao.github.io/code-trail/?lang=en#/courses/chapter-1"><picture><source media="(max-width: 640px) and (prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/SiriZhao/code-trail/6812ab0881e7daeb9a76f94e8ec4bd19dcf0a270/tutorial/hello-compact-en.png"><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/SiriZhao/code-trail/6812ab0881e7daeb9a76f94e8ec4bd19dcf0a270/tutorial/hello-en.png"><source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/SiriZhao/code-trail/6812ab0881e7daeb9a76f94e8ec4bd19dcf0a270/tutorial/hello-compact-en.gif"><img src="https://raw.githubusercontent.com/SiriZhao/code-trail/6812ab0881e7daeb9a76f94e8ec4bd19dcf0a270/tutorial/hello-en.gif" width="100%" alt="The first C lesson. Replace Hello with Hi, remove the first line break and reset the example. Click to try it."></picture></a>
+
+1. Choose **Run example**. You’ll see `Hello!` and `Welcome!` on separate lines. The text a program displays is called its **output**.
+2. Find the first `Hello!` in the code. Change just `Hello` to `Hi`. Keep the quotes, the exclamation point and the `\n`. Run it again. The first line now says `Hi!`.
+3. What would happen if you deleted the `\n` after `Hi!`? Make a guess, then try it. Choose **Reset example** and run it to start over.
+
+<details>
+<summary><strong>Check your prediction and read a line of C</strong></summary>
+
+~~~c
+printf("Hi!\n");
+~~~
+
+`printf` displays the text inside the quotes. The `\n` starts a new line. Take it out and the greetings run together as `Hi!Welcome!`. The `;` tells C where this instruction ends.
+
+**A little challenge**　Make the first line say `Good morning!` without changing the second one. [Before](https://raw.githubusercontent.com/SiriZhao/code-trail/6812ab0881e7daeb9a76f94e8ec4bd19dcf0a270/tutorial/course-original-en.png) · [After editing](https://raw.githubusercontent.com/SiriZhao/code-trail/6812ab0881e7daeb9a76f94e8ec4bd19dcf0a270/tutorial/course-hi-en.png)
+
+</details>
+
+**[Try it yourself](https://sirizhao.github.io/code-trail/?lang=en#/courses/chapter-1)** · [Follow the illustrated lesson](https://github.com/SiriZhao/code-trail/blob/showcase/guides/en/first-program.md) · [Pick a first language](https://github.com/SiriZhao/code-trail/blob/showcase/guides/en/choose.md) · [English and Chinese glossary](https://github.com/SiriZhao/code-trail/blob/showcase/guides/en/terms.md)
+
+## It ran. Why didn’t it pass?
+
+Open [Hello, C·Path!](https://sirizhao.github.io/code-trail/?lang=en#/practice/orig-hello-world). The exercise asks you to display a particular greeting. **Leave the input box empty.** Try the starter code first.
+
+| Button | When to use it |
+| --- | --- |
+| **Run** | See what your code prints |
+| **Run examples** | Check the examples in the question |
+| **Submit tests** | Check every case and record the attempt |
+
+A program can run perfectly well and say the wrong thing. The starter prints `Hello, C!`. The exercise asks for `Hello, C·Path!`. Count from the first letter, including the comma and the space. **What’s different at character nine?**
+
+<details>
+<summary><strong>I found the difference. How do I get from 0/1 to 1/1?</strong></summary>
+
+Inside the quotes, replace `Hello, C!` with `Hello, C·Path!`. Keep the final `\n`. You can copy the middle dot `·` from the question. Choose **Run examples**, then **Submit tests**. A score of **1/1** means you passed the test.
+
+<a href="https://sirizhao.github.io/code-trail/?lang=en#/practice/orig-hello-world"><img src="https://raw.githubusercontent.com/SiriZhao/code-trail/6812ab0881e7daeb9a76f94e8ec4bd19dcf0a270/tutorial/c-mistake-en.png" width="100%" alt="The first submission. Line 1, column 9 expected a middle dot but got an exclamation point"></a>
+
+[See the passing attempt](https://raw.githubusercontent.com/SiriZhao/code-trail/6812ab0881e7daeb9a76f94e8ec4bd19dcf0a270/tutorial/c-solved-en.png) · [Add two numbers](https://sirizhao.github.io/code-trail/?lang=en#/practice/orig-sum-two-integers) · [Work through both C problems](https://github.com/SiriZhao/code-trail/blob/showcase/guides/en/c.md)
+
+</details>
+
+**On a phone**, read **Problem**, switch to **Code** to edit and scroll down to **Custom input** when the task needs data. After a run, check **Results**. Tap **Code** to make another change. [See the phone controls](https://github.com/SiriZhao/code-trail/blob/showcase/guides/en/mobile.md)
+
+## Prefer Python? Count passengers at two stops
+
+Eight people get on a bus, then five more. How can you make the computer tell you how many people got on altogether?
+
+1. Open [Unpack a line](https://sirizhao.github.io/code-trail/?lang=en#/practice/python-read-1). Pick `split` and choose **Check answer**. It separates a line of text into pieces. The program turns the pieces into integers so it can add them.
+2. Open [Two stops](https://sirizhao.github.io/code-trail/?lang=en#/practice/python-join). The exercise reads the numbers for you and keeps them in a list called `a`. Picture a row of boxes numbered from zero. `a[0]` holds the first count and `a[1]` the second.
+3. Find this small section in the editor. Replace only the line that says `return 0` with the second line below, including four leading spaces. The word `return` hands your answer back to the exercise.
+
+~~~python
+def solve(a):
+    return a[0] + a[1]
+~~~
+
+Type `8 5` with a space into **Custom input**. Choose **Run** and look for `13`. Try `0 9` next. You should get `9`. Now choose **Run examples** for two cases and **Submit tests** for all six.
+
+<details>
+<summary><strong>I got 13. Why did only one of six tests pass?</strong></summary>
+
+A fixed `return 13` gives the same answer on every bus ride. The second test, `0 9`, catches it. Add the two counts instead and all six cases pass.
+
+<a href="https://sirizhao.github.io/code-trail/?lang=en#/practice/python-join"><img src="https://raw.githubusercontent.com/SiriZhao/code-trail/6812ab0881e7daeb9a76f94e8ec4bd19dcf0a270/tutorial/python-join-en.png" width="100%" alt="Returning 13 passes only one case. The second case expects 9 and gets 13"></a>
+
+[One run](https://raw.githubusercontent.com/SiriZhao/code-trail/6812ab0881e7daeb9a76f94e8ec4bd19dcf0a270/tutorial/py-run-en.png) · [Both examples](https://raw.githubusercontent.com/SiriZhao/code-trail/6812ab0881e7daeb9a76f94e8ec4bd19dcf0a270/tutorial/py-examples-en.png) · [All six tests](https://raw.githubusercontent.com/SiriZhao/code-trail/6812ab0881e7daeb9a76f94e8ec4bd19dcf0a270/tutorial/py-solved-en.png)
+
+</details>
+
+**[Try your own numbers](https://sirizhao.github.io/code-trail/?lang=en#/practice/python-join)** · [Python walkthrough](https://github.com/SiriZhao/code-trail/blob/showcase/guides/en/python.md) · [Debug a failed test](https://github.com/SiriZhao/code-trail/blob/showcase/guides/en/debugging.md) · [Plan your first week](https://github.com/SiriZhao/code-trail/blob/showcase/guides/en/week.md)
 
 ## Will Python turn a zero into -1?
 
@@ -86,6 +166,31 @@ Warm-ups do not send code. Online execution requires confirmation and depends on
 
 New to programming? [Take the ten-minute tour](https://github.com/SiriZhao/code-trail/blob/showcase/start-en.md) to get a program from five passing tests to all eight. For a longer course, try [C in twelve lessons](https://sirizhao.github.io/code-trail/?lang=en#/plans/c?language=c), [campus SQL](https://sirizhao.github.io/code-trail/?lang=en#/plans/sql-campus?language=sql) or [browse all 12 study plans](https://sirizhao.github.io/code-trail/?lang=en#/plans).
 
+## What can I do when I come back?
+
+**If you have a little time each day**, [start your first week of Python](https://sirizhao.github.io/code-trail/?lang=en#/plans/first-week?language=python). Read a lesson, fill in one gap and solve two small problems a day. You can split a day into shorter sessions. [Open the 21 exercises by day](https://github.com/SiriZhao/code-trail/blob/showcase/guides/en/week.md) · [Find another plan](https://sirizhao.github.io/code-trail/?lang=en#/plans)
+
+**If you just got out of class**, find [today’s chapter](https://sirizhao.github.io/code-trail/?lang=en#/courses) or [browse exercises](https://sirizhao.github.io/code-trail/?lang=en#/bank). Try [C++ vectors](https://github.com/SiriZhao/code-trail/blob/showcase/guides/en/cpp.md), [JavaScript arrays](https://github.com/SiriZhao/code-trail/blob/showcase/guides/en/javascript.md), [a SQL class list](https://github.com/SiriZhao/code-trail/blob/showcase/guides/en/sql.md) or [HTML and CSS](https://github.com/SiriZhao/code-trail/blob/showcase/guides/en/web.md). On the bus? Trace [a Java list](https://github.com/SiriZhao/code-trail/blob/showcase/guides/en/java.md) on your phone.
+
+**If you keep missing the same step**, reopen a failed submission in [Mistakes](https://sirizhao.github.io/code-trail/?lang=en#/review?tab=mistakes). A full pass clears it from that list. Choose **Save** or **Mark for review** to keep it handy. [Saved problems](https://sirizhao.github.io/code-trail/?lang=en#/review?tab=star) · [Write a useful practice note](https://github.com/SiriZhao/code-trail/blob/showcase/guides/en/review.md)
+
+## Sit a practice exam from start to finish
+
+1. [Choose a paper](https://github.com/SiriZhao/code-trail/blob/showcase/subjects-en.md). To see how partial credit works, open [Data structures Midterm A](https://sirizhao.github.io/code-trail/?lang=en#/exams/dsa?paper=dsa.mid-a). There are ten problems worth 100 points in total. Pick **45 minutes** or **Untimed**, then **Start exam**.
+2. Answer the steps you know and **Flag** any you want to revisit. Use **Pause** before you leave and **Resume exam** when you return. Closing the tab alone leaves the clock running. Once time runs out, answers lock. You still need to submit.
+3. Choose **Submit exam** to check for blanks. When ready, choose **Submit and grade**. Read one explanation for a missed step and try it again tomorrow.
+
+<details>
+<summary><strong>Can I earn points for just one step?</strong></summary>
+
+Yes. In this trial we answered `12` for the first step of problem 1 and left everything else blank. The score was **3/100**. Its three steps are worth 3, 3 and 4 points. To practice just that problem, [open the trace](https://sirizhao.github.io/code-trail/?lang=en#/exams/dsa?task=pen-dsa-insert) without starting the exam.
+
+<a href="https://sirizhao.github.io/code-trail/?lang=en#/exams/dsa?paper=dsa.mid-a"><img src="https://raw.githubusercontent.com/SiriZhao/code-trail/6812ab0881e7daeb9a76f94e8ec4bd19dcf0a270/tutorial/graded-en.png" width="100%" alt="Data structures Midterm A with three points for the first step alone"></a>
+
+[Timer](https://raw.githubusercontent.com/SiriZhao/code-trail/6812ab0881e7daeb9a76f94e8ec4bd19dcf0a270/tutorial/timer-en.png) · [Before you submit](https://raw.githubusercontent.com/SiriZhao/code-trail/6812ab0881e7daeb9a76f94e8ec4bd19dcf0a270/tutorial/check-en.png) · [Read the exam walkthrough](https://github.com/SiriZhao/code-trail/blob/showcase/guides/en/exam.md)
+
+</details>
+
 ## Take a mock exam or teach a class
 
 [Python Midterm A](https://sirizhao.github.io/code-trail/?lang=en#/exams/python?paper=python.mid-a) has eight questions worth 100 points, including the zero-score puzzle above. Set a 60-minute timer or work at your own pace. Submit to see the breakdown, then try the questions you missed again.
@@ -108,6 +213,42 @@ New to programming? [Take the ten-minute tour](https://github.com/SiriZhao/code-
 Share the [Python challenge](https://raw.githubusercontent.com/SiriZhao/code-trail/5801e40c31352136bc70ffd2e2fa5865a9e8caa3/media/quiz-en.png) with a friend or put up a [course poster](https://raw.githubusercontent.com/SiriZhao/code-trail/5801e40c31352136bc70ffd2e2fa5865a9e8caa3/media/poster-en.png). Click an answer in the quiz PDF or scan the QR code on a printed card. Extract the exam ZIP and open `index.html` to choose a paper.
 
 [Open the study desk](https://sirizhao.github.io/code-trail/?lang=en) · [Find an exam](https://github.com/SiriZhao/code-trail/blob/showcase/subjects-en.md) · [Class activities and screenshots](https://github.com/SiriZhao/code-trail/blob/showcase/start-en.md)
+
+## For study groups and teachers
+
+**[Explore 18 beginner topics](https://github.com/SiriZhao/code-trail/blob/showcase/guides/en/index.md)** · [Quiz cards for 41 subjects](https://github.com/SiriZhao/code-trail/blob/showcase/cards-en.md) · [Teach a ten-minute warm-up or a full class](https://github.com/SiriZhao/code-trail/blob/showcase/guides/en/teach.md)
+
+| Take it with you | English | 中文 |
+| --- | --- | --- |
+| 8 printable pages | [Lab book](https://raw.githubusercontent.com/SiriZhao/code-trail/6812ab0881e7daeb9a76f94e8ec4bd19dcf0a270/tutorial/first-lab-en.pdf) | [实验册](https://raw.githubusercontent.com/SiriZhao/code-trail/6812ab0881e7daeb9a76f94e8ec4bd19dcf0a270/tutorial/first-lab-zh.pdf) |
+| One quiz per subject | [Pick a card](https://github.com/SiriZhao/code-trail/blob/showcase/cards-en.md) | [选科取图](https://github.com/SiriZhao/code-trail/blob/showcase/cards-zh.md) |
+| 63 classroom files | [Starter kit](https://raw.githubusercontent.com/SiriZhao/code-trail/6812ab0881e7daeb9a76f94e8ec4bd19dcf0a270/kits/codetrail-starter-en.zip) | [整套下载](https://raw.githubusercontent.com/SiriZhao/code-trail/6812ab0881e7daeb9a76f94e8ec4bd19dcf0a270/kits/codetrail-starter-zh.zip) |
+
+Each kit includes 41 quiz cards, 18 topic images, two posters and two PDFs. Have students write down a prediction first. Then scan the code, choose an answer and compare explanations.
+
+[Share lesson one](https://raw.githubusercontent.com/SiriZhao/code-trail/6812ab0881e7daeb9a76f94e8ec4bd19dcf0a270/covers/first-program-en.png) · [Python quiz](https://raw.githubusercontent.com/SiriZhao/code-trail/6812ab0881e7daeb9a76f94e8ec4bd19dcf0a270/cards/en/python-en.png) · [SQL quiz](https://raw.githubusercontent.com/SiriZhao/code-trail/6812ab0881e7daeb9a76f94e8ec4bd19dcf0a270/cards/en/sql-en.png) · [Data structures quiz](https://raw.githubusercontent.com/SiriZhao/code-trail/6812ab0881e7daeb9a76f94e8ec4bd19dcf0a270/cards/en/dsa-en.png)
+
+## Before you go
+
+<details>
+<summary><strong>I don’t understand a message. What should I check?</strong></summary>
+
+Use **中文** or **EN** at the top to switch languages. Both share your progress in this browser. For a compiler error, read the first message and check quotes, brackets and the previous line. For a wrong answer, copy the first failing input, change one thing and rerun it.
+
+[Plain-language glossary](https://github.com/SiriZhao/code-trail/blob/showcase/guides/en/terms.md) · [Three common mistakes](https://github.com/SiriZhao/code-trail/blob/showcase/guides/en/debugging.md) · [Help](https://sirizhao.github.io/code-trail/?lang=en#/help)
+
+</details>
+
+<details>
+<summary><strong>Can I take my phone drafts to my computer?</strong></summary>
+
+1. Open [Settings](https://sirizhao.github.io/code-trail/?lang=en#/settings) on your phone, choose **Export progress** and find `codetrail-progress.json` in your downloads. This file can include your code. Keep it private.
+2. Transfer the file to your own computer. If you have progress there, export it as a separate backup first.
+3. Choose **Import progress** in the new browser. Confirming **replaces the current progress**. Cancel if you’re unsure. Open a saved exercise to check the restore.
+
+[Find both buttons](https://raw.githubusercontent.com/SiriZhao/code-trail/6812ab0881e7daeb9a76f94e8ec4bd19dcf0a270/tutorial/mobile-backup-en.png) · [Full transfer guide](https://github.com/SiriZhao/code-trail/blob/showcase/guides/en/mobile.md)
+
+</details>
 
 ## Running code and saving work
 

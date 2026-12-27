@@ -2,6 +2,8 @@
 
 [码途首页](https://github.com/SiriZhao/code-trail) · [搜课程](https://sirizhao.github.io/code-trail/learn/) · [十分钟导览](https://github.com/SiriZhao/code-trail/blob/showcase/start-zh.md) · [English](https://github.com/SiriZhao/code-trail/blob/showcase/subjects-en.md)
 
+**第一次来？** [先改一句问候](https://github.com/SiriZhao/code-trail/blob/showcase/guides/zh/first-program.md) · [按目标选课](https://github.com/SiriZhao/code-trail/blob/showcase/guides/zh/choose.md) · [41 科自测卡](https://github.com/SiriZhao/code-trail/blob/showcase/cards-zh.md) · [下载实验册](https://raw.githubusercontent.com/SiriZhao/code-trail/6812ab0881e7daeb9a76f94e8ec4bd19dcf0a270/tutorial/first-lab-zh.pdf)
+
 先点问题做一次不计分的自测，接着读讲解、分步作答或直接上机。点卷名先看题型和分值，准备好了再开始计时。
 
 **41 门课 · 944 章 · 166 套模拟卷**　多门课会用到同一道题，单科题量不能直接相加。
@@ -353,3 +355,5 @@
 [期中 A](https://sirizhao.github.io/code-trail/?lang=zh#/exams/zig?paper=zig.mid-a) · [期中 B](https://sirizhao.github.io/code-trail/?lang=zh#/exams/zig?paper=zig.mid-b) · [期末 A](https://sirizhao.github.io/code-trail/?lang=zh#/exams/zig?paper=zig.end-a) · [期末 B](https://sirizhao.github.io/code-trail/?lang=zh#/exams/zig?paper=zig.end-b) · 60 / 90 分钟
 
 [学习台](https://sirizhao.github.io/code-trail/?lang=zh) · [学习计划](https://sirizhao.github.io/code-trail/?lang=zh#/plans) · [错题本](https://sirizhao.github.io/code-trail/?lang=zh#/review?tab=mistakes) · [打印与下载](https://github.com/SiriZhao/code-trail)
+
+[新手指南](https://github.com/SiriZhao/code-trail/blob/showcase/guides/zh/index.md) · [带一节上机课](https://github.com/SiriZhao/code-trail/blob/showcase/guides/zh/teach.md)

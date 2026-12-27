@@ -2,6 +2,8 @@
 
 [CodeTrail](https://github.com/SiriZhao/code-trail/blob/showcase/README.md) · [Study desk](https://sirizhao.github.io/code-trail/?lang=en) · [Subjects and exams](https://github.com/SiriZhao/code-trail/blob/showcase/subjects-en.md) · [简体中文](https://github.com/SiriZhao/code-trail/blob/showcase/start-zh.md)
 
+**New here?** [Change a greeting](https://github.com/SiriZhao/code-trail/blob/showcase/guides/en/first-program.md) · [Choose a subject](https://github.com/SiriZhao/code-trail/blob/showcase/guides/en/choose.md) · [41 quiz cards](https://github.com/SiriZhao/code-trail/blob/showcase/cards-en.md) · [Get the lab book](https://raw.githubusercontent.com/SiriZhao/code-trail/6812ab0881e7daeb9a76f94e8ec4bd19dcf0a270/tutorial/first-lab-en.pdf)
+
 A student gets 63 on the first exam and zero on the resit. The school records the resit whenever the student takes it. **Why might a program report 63?** Work through the four steps below in a browser. You can start at any step.
 
 ## 1 minute · Make a prediction
@@ -106,3 +108,5 @@ Return to the [study desk](https://sirizhao.github.io/code-trail/?lang=en) to pi
 <a href="https://sirizhao.github.io/code-trail/?lang=en"><img src="https://raw.githubusercontent.com/SiriZhao/code-trail/5801e40c31352136bc70ffd2e2fa5865a9e8caa3/media/home-en.png" width="100%" alt="Course progress, exam practice and algorithms on the study desk"></a>
 
 [Pick another subject](https://sirizhao.github.io/code-trail/learn/en/) · [Start your first week](https://sirizhao.github.io/code-trail/?lang=en#/plans/first-week?language=python) · [Get the app and print materials](https://github.com/SiriZhao/code-trail/blob/showcase/README.md)
+
+[Beginner guides](https://github.com/SiriZhao/code-trail/blob/showcase/guides/en/index.md) · [Run a classroom activity](https://github.com/SiriZhao/code-trail/blob/showcase/guides/en/teach.md)

@@ -2,6 +2,8 @@
 
 [CodeTrail](https://github.com/SiriZhao/code-trail/blob/showcase/README.md) · [Find a subject](https://sirizhao.github.io/code-trail/learn/en/) · [Ten-minute tour](https://github.com/SiriZhao/code-trail/blob/showcase/start-en.md) · [简体中文](https://github.com/SiriZhao/code-trail/blob/showcase/subjects-zh.md)
 
+**New here?** [Change a greeting](https://github.com/SiriZhao/code-trail/blob/showcase/guides/en/first-program.md) · [Choose a subject](https://github.com/SiriZhao/code-trail/blob/showcase/guides/en/choose.md) · [41 quiz cards](https://github.com/SiriZhao/code-trail/blob/showcase/cards-en.md) · [Get the lab book](https://raw.githubusercontent.com/SiriZhao/code-trail/6812ab0881e7daeb9a76f94e8ec4bd19dcf0a270/tutorial/first-lab-en.pdf)
+
 Start with the ungraded question, then try the lesson, the graded steps or the lab. Choose a paper to see its outline before starting the timer.
 
 **41 subjects · 944 lessons · 166 practice papers**　Some subjects share problems, so their exercise counts overlap.
@@ -353,3 +355,5 @@ Use fictional input, check the provider before confirming, and keep personal inf
 [Midterm A](https://sirizhao.github.io/code-trail/?lang=en#/exams/zig?paper=zig.mid-a) · [Midterm B](https://sirizhao.github.io/code-trail/?lang=en#/exams/zig?paper=zig.mid-b) · [Final A](https://sirizhao.github.io/code-trail/?lang=en#/exams/zig?paper=zig.end-a) · [Final B](https://sirizhao.github.io/code-trail/?lang=en#/exams/zig?paper=zig.end-b) · 60 / 90 min
 
 [Study desk](https://sirizhao.github.io/code-trail/?lang=en) · [Study plans](https://sirizhao.github.io/code-trail/?lang=en#/plans) · [Mistakes](https://sirizhao.github.io/code-trail/?lang=en#/review?tab=mistakes) · [Downloads](https://github.com/SiriZhao/code-trail/blob/showcase/README.md)
+
+[Beginner guides](https://github.com/SiriZhao/code-trail/blob/showcase/guides/en/index.md) · [Run a classroom activity](https://github.com/SiriZhao/code-trail/blob/showcase/guides/en/teach.md)
