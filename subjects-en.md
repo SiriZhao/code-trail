@@ -1,14 +1,16 @@
 # Practice and exams by subject
 
-[CodeTrail](https://github.com/SiriZhao/code-trail/blob/showcase/README.md) · [Find a subject](https://sirizhao.github.io/code-trail/learn/en/) · [Ten-minute tour](https://github.com/SiriZhao/code-trail/blob/showcase/start-en.md) · [简体中文](https://github.com/SiriZhao/code-trail/blob/showcase/subjects-zh.md)
+[CodeTrail](https://github.com/SiriZhao/code-trail/blob/showcase/README.md) · [Find a subject](https://sirizhao.github.io/code-trail/learn/en/) · [Ten-minute tour](https://github.com/SiriZhao/code-trail/blob/showcase/start-en.md) · [简体中文](https://github.com/SiriZhao/code-trail/blob/showcase/subjects-zh.md) · [Browse the illustrated guides](https://sirizhao.github.io/code-trail/guides/en/) · [Check your first prediction](https://sirizhao.github.io/code-trail/guides/en/first-program/#try)
 
 **New here?** [Change a greeting](https://github.com/SiriZhao/code-trail/blob/showcase/guides/en/first-program.md) · [Choose a subject](https://github.com/SiriZhao/code-trail/blob/showcase/guides/en/choose.md) · [41 quiz cards](https://github.com/SiriZhao/code-trail/blob/showcase/cards-en.md) · [Get the lab book](https://raw.githubusercontent.com/SiriZhao/code-trail/6812ab0881e7daeb9a76f94e8ec4bd19dcf0a270/tutorial/first-lab-en.pdf)
+
+[Get the 40-page handbook](https://raw.githubusercontent.com/SiriZhao/code-trail/ac3dd7ab8780e82cf78283f901b9cd501abbf7ba/handbooks/codetrail-handbook-en.pdf) · [See sample pages](https://github.com/SiriZhao/code-trail/blob/showcase/handbooks/README.md)  Pick a topic on page 3 and check your answers on pages 38–39.
 
 Start with the ungraded question, then try the lesson, the graded steps or the lab. Choose a paper to see its outline before starting the timer.
 
 **41 subjects · 944 lessons · 166 practice papers**　Some subjects share problems, so their exercise counts overlap.
 
-[Workbook PDF](https://sirizhao.github.io/code-trail/worksheets/en.pdf) · [Blank exams ZIP](https://github.com/SiriZhao/code-trail/releases/download/v2.2.0-rc.1/code-trail-v2.2.0-rc.1-exams-en.zip) · [Quiz cards](https://raw.githubusercontent.com/SiriZhao/code-trail/5801e40c31352136bc70ffd2e2fa5865a9e8caa3/media/cards-en.pdf)
+[Workbook PDF](https://sirizhao.github.io/code-trail/worksheets/en.pdf) · [Blank exams ZIP](https://github.com/SiriZhao/code-trail/releases/download/v2.2.0/code-trail-v2.2.0-exams-en.zip) · [Quiz cards](https://raw.githubusercontent.com/SiriZhao/code-trail/5801e40c31352136bc70ffd2e2fa5865a9e8caa3/media/cards-en.pdf)
 
 ## In-browser runtimes
 

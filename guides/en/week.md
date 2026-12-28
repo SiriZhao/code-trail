@@ -4,7 +4,7 @@
 
 <a href="https://sirizhao.github.io/code-trail/?lang=en#/plans/first-week?language=python"><img src="https://raw.githubusercontent.com/SiriZhao/code-trail/6812ab0881e7daeb9a76f94e8ec4bd19dcf0a270/covers/week-en.png" width="100%" alt="CodeTrail · One blank at a time From a line of input to lists in a week."></a>
 
-**[Open the plan](https://sirizhao.github.io/code-trail/?lang=en#/plans/first-week?language=python)** · [Download this image](https://raw.githubusercontent.com/SiriZhao/code-trail/6812ab0881e7daeb9a76f94e8ec4bd19dcf0a270/covers/week-en.png)
+**[Open the plan](https://sirizhao.github.io/code-trail/?lang=en#/plans/first-week?language=python)** · [Read and check yourself](https://sirizhao.github.io/code-trail/guides/en/week/) · [Download this image](https://raw.githubusercontent.com/SiriZhao/code-trail/6812ab0881e7daeb9a76f94e8ec4bd19dcf0a270/covers/week-en.png)
 
 Open [Your first week of code](https://sirizhao.github.io/code-trail/?lang=en#/plans/first-week?language=python), check that you’re using Python and choose **Start plan**. Each day gives you a lesson, one gap to fill and two coding exercises. It’s fine to split a day into shorter sessions.
 

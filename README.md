@@ -10,7 +10,9 @@
 
 **CodeTrail (码途)** is a free place to practice programming in your browser. Read a short lesson, change a line of code and see what happens. When an exam is coming up, try a timed paper and find out exactly which step cost you points. **No account or installation needed.**
 
-**[Try C](https://sirizhao.github.io/code-trail/?lang=en#/courses/chapter-1)** · [Try Python](https://sirizhao.github.io/code-trail/?lang=en#/practice/python-read-1) · [Lab PDF](https://raw.githubusercontent.com/SiriZhao/code-trail/6812ab0881e7daeb9a76f94e8ec4bd19dcf0a270/tutorial/first-lab-en.pdf)
+**[Try C](https://sirizhao.github.io/code-trail/?lang=en#/courses/chapter-1)** · [Try Python](https://sirizhao.github.io/code-trail/?lang=en#/practice/python-read-1) · [Guides](https://sirizhao.github.io/code-trail/guides/en/) · [Lab PDF](https://sirizhao.github.io/code-trail/guides/first-lab-en.pdf)
+
+**[Print the 40-page handbook](https://github.com/SiriZhao/code-trail/blob/showcase/handbooks/README.md)** · [Pick a classroom card](https://github.com/SiriZhao/code-trail/blob/showcase/cards-en.md) · [Teach a ten-minute class](https://github.com/SiriZhao/code-trail/blob/showcase/guides/en/teach.md)
 
 ## Make it say hello
 
@@ -208,7 +210,7 @@ Yes. In this trial we answered `12` for the first step of problem 1 and left eve
 | --- | --- | --- |
 | Six cut-out quizzes on one A4 sheet | [Quiz cards](https://raw.githubusercontent.com/SiriZhao/code-trail/5801e40c31352136bc70ffd2e2fa5865a9e8caa3/media/cards-en.pdf) | [题卡 PDF](https://raw.githubusercontent.com/SiriZhao/code-trail/5801e40c31352136bc70ffd2e2fa5865a9e8caa3/media/cards-zh.pdf) |
 | One page per subject with a linked index | [Workbook](https://sirizhao.github.io/code-trail/worksheets/en.pdf) | [练习册 PDF](https://sirizhao.github.io/code-trail/worksheets/zh.pdf) |
-| 166 blank papers, ready to print | [Exams ZIP](https://github.com/SiriZhao/code-trail/releases/download/v2.2.0-rc.1/code-trail-v2.2.0-rc.1-exams-en.zip) | [中文卷 ZIP](https://github.com/SiriZhao/code-trail/releases/download/v2.2.0-rc.1/code-trail-v2.2.0-rc.1-exams-zh.zip) |
+| 166 blank papers, ready to print | [Exams ZIP](https://github.com/SiriZhao/code-trail/releases/download/v2.2.0/code-trail-v2.2.0-exams-en.zip) | [中文卷 ZIP](https://github.com/SiriZhao/code-trail/releases/download/v2.2.0/code-trail-v2.2.0-exams-zh.zip) |
 
 Share the [Python challenge](https://raw.githubusercontent.com/SiriZhao/code-trail/5801e40c31352136bc70ffd2e2fa5865a9e8caa3/media/quiz-en.png) with a friend or put up a [course poster](https://raw.githubusercontent.com/SiriZhao/code-trail/5801e40c31352136bc70ffd2e2fa5865a9e8caa3/media/poster-en.png). Click an answer in the quiz PDF or scan the QR code on a printed card. Extract the exam ZIP and open `index.html` to choose a paper.
 
@@ -257,9 +259,9 @@ Use **中文** or **EN** at the top to switch languages. Both share your progres
 **Switching devices?** Progress stays in your browser. Export it from Settings before switching device, domain or port, then import it in the new browser. Answers and grading rules are visible in the browser. These exams are for self-study. Local results cannot verify a student's identity.
 
 <details>
-<summary><strong>Download the 2.2.0-rc.1 prerelease and run it locally</strong></summary>
+<summary><strong>Download the 2.2.0 release and run it locally</strong></summary>
 
-1. Download the [site ZIP](https://github.com/SiriZhao/code-trail/releases/download/v2.2.0-rc.1/code-trail-v2.2.0-rc.1-pages.zip) and compare its hash with [SHA256SUMS](https://github.com/SiriZhao/code-trail/blob/main/SHA256SUMS). The [site manifest](https://github.com/SiriZhao/code-trail/releases/download/v2.2.0-rc.1/code-trail-v2.2.0-rc.1-pages.json) lists individual file hashes.
+1. Download the [site ZIP](https://github.com/SiriZhao/code-trail/releases/download/v2.2.0/code-trail-v2.2.0-pages.zip) and compare its hash with [SHA256SUMS](https://github.com/SiriZhao/code-trail/blob/main/SHA256SUMS). The [site manifest](https://github.com/SiriZhao/code-trail/releases/download/v2.2.0/code-trail-v2.2.0-pages.json) lists individual file hashes.
 2. Extract into an empty `code-trail/` folder with `index.html` directly inside it. In the parent directory, run `python -m http.server 8000 --bind 127.0.0.1`.
 3. Open the [local study desk](http://127.0.0.1:8000/code-trail/?lang=en). Opening the HTML file directly will prevent modules from loading. GitHub's automatic Source code archives contain distribution notes, verification files and the deployment workflow.
 
@@ -267,4 +269,4 @@ Use **中文** or **EN** at the top to switch languages. Both share your progres
 
 CodeTrail distributes the static application here. The development project is maintained privately. Browser-delivered code and lessons remain inspectable. The original licenses for v2.0.0 and v2.1.0 still apply. When reporting a problem, include the question ID, interface language, browser version and steps to reproduce it. Leave out personal data.
 
-[Prerelease downloads](https://github.com/SiriZhao/code-trail/releases/tag/v2.2.0-rc.1) · [Issues](https://github.com/SiriZhao/code-trail/issues) · [Feedback guide](https://github.com/SiriZhao/code-trail/blob/main/CONTRIBUTING.md) · [MIT license](https://github.com/SiriZhao/code-trail/blob/main/LICENSE) · [Third-party notices](https://github.com/SiriZhao/code-trail/blob/main/THIRD_PARTY.txt) · [简体中文](https://github.com/SiriZhao/code-trail)
+[Release downloads](https://github.com/SiriZhao/code-trail/releases/tag/v2.2.0) · [Issues](https://github.com/SiriZhao/code-trail/issues) · [Feedback guide](https://github.com/SiriZhao/code-trail/blob/main/CONTRIBUTING.md) · [MIT license](https://github.com/SiriZhao/code-trail/blob/main/LICENSE) · [Third-party notices](https://github.com/SiriZhao/code-trail/blob/main/THIRD_PARTY.txt) · [简体中文](https://github.com/SiriZhao/code-trail)

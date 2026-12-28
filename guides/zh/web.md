@@ -4,7 +4,7 @@
 
 <a href="https://sirizhao.github.io/code-trail/?lang=zh#/practice/html-lab-journal"><img src="https://raw.githubusercontent.com/SiriZhao/code-trail/6812ab0881e7daeb9a76f94e8ec4bd19dcf0a270/covers/web-zh.png" width="100%" alt="CodeTrail 码途 · 第一张网页写什么？ 写标题、加一段话，再给表格上色"></a>
 
-**[创建一页日记](https://sirizhao.github.io/code-trail/?lang=zh#/practice/html-lab-journal)** · [下载本页分享图](https://raw.githubusercontent.com/SiriZhao/code-trail/6812ab0881e7daeb9a76f94e8ec4bd19dcf0a270/covers/web-zh.png)
+**[创建一页日记](https://sirizhao.github.io/code-trail/?lang=zh#/practice/html-lab-journal)** · [图解与随堂小测](https://sirizhao.github.io/code-trail/guides/web/) · [下载本页分享图](https://raw.githubusercontent.com/SiriZhao/code-trail/6812ab0881e7daeb9a76f94e8ec4bd19dcf0a270/covers/web-zh.png)
 
 如果想先做出一个看得见的东西，可以从两个网页小实验开始。HTML 告诉浏览器一段文字是标题还是正文，CSS 决定它怎么显示。
 

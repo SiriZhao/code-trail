@@ -4,7 +4,7 @@
 
 <a href="https://sirizhao.github.io/code-trail/?lang=zh#/practice/cpp-join"><img src="https://raw.githubusercontent.com/SiriZhao/code-trail/6812ab0881e7daeb9a76f94e8ec4bd19dcf0a270/covers/cpp-zh.png" width="100%" alt="CodeTrail 码途 · 改过了，原值怎么没变？ 从两个数相加走到循环里的引用"></a>
 
-**[打开 C++ 练习](https://sirizhao.github.io/code-trail/?lang=zh#/practice/cpp-join)** · [下载本页分享图](https://raw.githubusercontent.com/SiriZhao/code-trail/6812ab0881e7daeb9a76f94e8ec4bd19dcf0a270/covers/cpp-zh.png)
+**[打开 C++ 练习](https://sirizhao.github.io/code-trail/?lang=zh#/practice/cpp-join)** · [图解与随堂小测](https://sirizhao.github.io/code-trail/guides/cpp/) · [下载本页分享图](https://raw.githubusercontent.com/SiriZhao/code-trail/6812ab0881e7daeb9a76f94e8ec4bd19dcf0a270/covers/cpp-zh.png)
 
 先用两个数练习**下标**，再观察循环会不会真的修改原来的数。这两件事都可以在浏览器里学。
 

@@ -4,7 +4,7 @@
 
 <a href="https://sirizhao.github.io/code-trail/?lang=zh#/practice/orig-sum-two-integers"><img src="https://raw.githubusercontent.com/SiriZhao/code-trail/6812ab0881e7daeb9a76f94e8ec4bd19dcf0a270/covers/debugging-zh.png" width="100%" alt="CodeTrail 码途 · 报错先看哪一行？ 用最小的例子找到第一个差别"></a>
 
-**[打开调试练习](https://sirizhao.github.io/code-trail/?lang=zh#/practice/orig-sum-two-integers)** · [下载本页分享图](https://raw.githubusercontent.com/SiriZhao/code-trail/6812ab0881e7daeb9a76f94e8ec4bd19dcf0a270/covers/debugging-zh.png)
+**[打开调试练习](https://sirizhao.github.io/code-trail/?lang=zh#/practice/orig-sum-two-integers)** · [图解与随堂小测](https://sirizhao.github.io/code-trail/guides/debugging/) · [下载本页分享图](https://raw.githubusercontent.com/SiriZhao/code-trail/6812ab0881e7daeb9a76f94e8ec4bd19dcf0a270/covers/debugging-zh.png)
 
 先别把整段代码删了重写。保留第一条错误提示和一组能让问题出现的输入。每次只改一处，再用同一组输入检查。
 

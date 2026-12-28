@@ -4,7 +4,9 @@
 
 <a href="https://sirizhao.github.io/code-trail/learn/en/"><img src="https://raw.githubusercontent.com/SiriZhao/code-trail/6812ab0881e7daeb9a76f94e8ec4bd19dcf0a270/covers/index-en.png" width="100%" alt="CodeTrail · What should I type first? Run a sample. Solve a small problem."></a>
 
-**[Choose a course](https://sirizhao.github.io/code-trail/learn/en/)** · [Download this image](https://raw.githubusercontent.com/SiriZhao/code-trail/6812ab0881e7daeb9a76f94e8ec4bd19dcf0a270/covers/index-en.png)
+**[Choose a course](https://sirizhao.github.io/code-trail/learn/en/)** · [Read and check yourself](https://sirizhao.github.io/code-trail/guides/en/) · [Download this image](https://raw.githubusercontent.com/SiriZhao/code-trail/6812ab0881e7daeb9a76f94e8ec4bd19dcf0a270/covers/index-en.png)
+
+[Get the 40-page handbook](https://raw.githubusercontent.com/SiriZhao/code-trail/ac3dd7ab8780e82cf78283f901b9cd501abbf7ba/handbooks/codetrail-handbook-en.pdf) · [See sample pages](https://github.com/SiriZhao/code-trail/blob/showcase/handbooks/README.md)  Print one lesson at a time. Change a C greeting on pages 6–7 or fill a gap in Python on pages 10–11.
 
 Before you press Run, write down one thing you expect to see. Now let the computer try it. If your two answers differ, you’ve found a good place to start learning.
 

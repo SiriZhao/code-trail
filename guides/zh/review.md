@@ -4,7 +4,7 @@
 
 <a href="https://sirizhao.github.io/code-trail/?lang=zh#/review?tab=mistakes"><img src="https://raw.githubusercontent.com/SiriZhao/code-trail/6812ab0881e7daeb9a76f94e8ec4bd19dcf0a270/covers/review-zh.png" width="100%" alt="CodeTrail 码途 · 这道错题，明天还会吗？ 换一组输入，看看是不是真的懂了"></a>
 
-**[打开错题本](https://sirizhao.github.io/code-trail/?lang=zh#/review?tab=mistakes)** · [下载本页分享图](https://raw.githubusercontent.com/SiriZhao/code-trail/6812ab0881e7daeb9a76f94e8ec4bd19dcf0a270/covers/review-zh.png)
+**[打开错题本](https://sirizhao.github.io/code-trail/?lang=zh#/review?tab=mistakes)** · [图解与随堂小测](https://sirizhao.github.io/code-trail/guides/review/) · [下载本页分享图](https://raw.githubusercontent.com/SiriZhao/code-trail/6812ab0881e7daeb9a76f94e8ec4bd19dcf0a270/covers/review-zh.png)
 
 “我又粗心了”很难指导下一次练习。换成“我把人数相加写成固定的 13，下一次要试一组带零的输入”，就知道接下来该做什么了。
 

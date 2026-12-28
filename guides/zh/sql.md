@@ -4,7 +4,7 @@
 
 <a href="https://sirizhao.github.io/code-trail/?lang=zh#/practice/sql-roster"><img src="https://raw.githubusercontent.com/SiriZhao/code-trail/6812ab0881e7daeb9a76f94e8ec4bd19dcf0a270/covers/sql-zh.png" width="100%" alt="CodeTrail 码途 · 名单为什么乱了序？ 写下第一条按学号排序的查询"></a>
 
-**[打开 SQL 练习](https://sirizhao.github.io/code-trail/?lang=zh#/practice/sql-roster)** · [下载本页分享图](https://raw.githubusercontent.com/SiriZhao/code-trail/6812ab0881e7daeb9a76f94e8ec4bd19dcf0a270/covers/sql-zh.png)
+**[打开 SQL 练习](https://sirizhao.github.io/code-trail/?lang=zh#/practice/sql-roster)** · [图解与随堂小测](https://sirizhao.github.io/code-trail/guides/sql/) · [下载本页分享图](https://raw.githubusercontent.com/SiriZhao/code-trail/6812ab0881e7daeb9a76f94e8ec4bd19dcf0a270/covers/sql-zh.png)
 
 SQL 用来向一张或几张表提问。把一张表想成点名册，每行是一位同学，每列是一类信息。这一次需要学号和姓名，按学号从小到大排列。
 

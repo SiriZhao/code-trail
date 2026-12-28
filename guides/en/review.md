@@ -4,7 +4,7 @@
 
 <a href="https://sirizhao.github.io/code-trail/?lang=en#/review?tab=mistakes"><img src="https://raw.githubusercontent.com/SiriZhao/code-trail/6812ab0881e7daeb9a76f94e8ec4bd19dcf0a270/covers/review-en.png" width="100%" alt="CodeTrail · Can I do it tomorrow? Change the numbers. Test the idea."></a>
 
-**[Open mistakes](https://sirizhao.github.io/code-trail/?lang=en#/review?tab=mistakes)** · [Download this image](https://raw.githubusercontent.com/SiriZhao/code-trail/6812ab0881e7daeb9a76f94e8ec4bd19dcf0a270/covers/review-en.png)
+**[Open mistakes](https://sirizhao.github.io/code-trail/?lang=en#/review?tab=mistakes)** · [Read and check yourself](https://sirizhao.github.io/code-trail/guides/en/review/) · [Download this image](https://raw.githubusercontent.com/SiriZhao/code-trail/6812ab0881e7daeb9a76f94e8ec4bd19dcf0a270/covers/review-en.png)
 
 “I was careless” gives tomorrow’s practice very little direction. Try “I hard-coded 13. Next time I’ll also test a bus stop with zero passengers.”
 

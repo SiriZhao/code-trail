@@ -4,7 +4,7 @@
 
 <a href="https://sirizhao.github.io/code-trail/learn/en/java/"><img src="https://raw.githubusercontent.com/SiriZhao/code-trail/6812ab0881e7daeb9a76f94e8ec4bd19dcf0a270/covers/java-en.png" width="100%" alt="CodeTrail · Does 1 or 7 go? Trace two removals on paper."></a>
 
-**[Try the Java quiz](https://sirizhao.github.io/code-trail/learn/en/java/)** · [Download this image](https://raw.githubusercontent.com/SiriZhao/code-trail/6812ab0881e7daeb9a76f94e8ec4bd19dcf0a270/covers/java-en.png)
+**[Try the Java quiz](https://sirizhao.github.io/code-trail/learn/en/java/)** · [Read and check yourself](https://sirizhao.github.io/code-trail/guides/en/java/) · [Download this image](https://raw.githubusercontent.com/SiriZhao/code-trail/6812ab0881e7daeb9a76f94e8ec4bd19dcf0a270/covers/java-en.png)
 
 Write `1 7 9 1` on paper. Number the four positions from zero. Today you’re tracing just two removals. **You can solve the card without sending any code.**
 

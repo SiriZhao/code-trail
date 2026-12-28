@@ -1,8 +1,10 @@
 # Ten minutes to save a zero
 
-[CodeTrail](https://github.com/SiriZhao/code-trail/blob/showcase/README.md) · [Study desk](https://sirizhao.github.io/code-trail/?lang=en) · [Subjects and exams](https://github.com/SiriZhao/code-trail/blob/showcase/subjects-en.md) · [简体中文](https://github.com/SiriZhao/code-trail/blob/showcase/start-zh.md)
+[CodeTrail](https://github.com/SiriZhao/code-trail/blob/showcase/README.md) · [Study desk](https://sirizhao.github.io/code-trail/?lang=en) · [Subjects and exams](https://github.com/SiriZhao/code-trail/blob/showcase/subjects-en.md) · [简体中文](https://github.com/SiriZhao/code-trail/blob/showcase/start-zh.md) · [Browse the illustrated guides](https://sirizhao.github.io/code-trail/guides/en/) · [Check your first prediction](https://sirizhao.github.io/code-trail/guides/en/first-program/#try)
 
 **New here?** [Change a greeting](https://github.com/SiriZhao/code-trail/blob/showcase/guides/en/first-program.md) · [Choose a subject](https://github.com/SiriZhao/code-trail/blob/showcase/guides/en/choose.md) · [41 quiz cards](https://github.com/SiriZhao/code-trail/blob/showcase/cards-en.md) · [Get the lab book](https://raw.githubusercontent.com/SiriZhao/code-trail/6812ab0881e7daeb9a76f94e8ec4bd19dcf0a270/tutorial/first-lab-en.pdf)
+
+[Get the 40-page handbook](https://raw.githubusercontent.com/SiriZhao/code-trail/ac3dd7ab8780e82cf78283f901b9cd501abbf7ba/handbooks/codetrail-handbook-en.pdf) · [See sample pages](https://github.com/SiriZhao/code-trail/blob/showcase/handbooks/README.md)  Pick a topic on page 3 and check your answers on pages 38–39.
 
 A student gets 63 on the first exam and zero on the resit. The school records the resit whenever the student takes it. **Why might a program report 63?** Work through the four steps below in a browser. You can start at any step.
 

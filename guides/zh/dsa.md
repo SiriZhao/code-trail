@@ -4,7 +4,7 @@
 
 <a href="https://sirizhao.github.io/code-trail/?lang=zh#/exams/dsa?task=pen-dsa-insert"><img src="https://raw.githubusercontent.com/SiriZhao/code-trail/6812ab0881e7daeb9a76f94e8ec4bd19dcf0a270/covers/dsa-zh.png" width="100%" alt="CodeTrail 码途 · 排对了，为什么才 7 分？ 手算一次顺序表插入，找回过程分"></a>
 
-**[做这道推演题](https://sirizhao.github.io/code-trail/?lang=zh#/exams/dsa?task=pen-dsa-insert)** · [下载本页分享图](https://raw.githubusercontent.com/SiriZhao/code-trail/6812ab0881e7daeb9a76f94e8ec4bd19dcf0a270/covers/dsa-zh.png)
+**[做这道推演题](https://sirizhao.github.io/code-trail/?lang=zh#/exams/dsa?task=pen-dsa-insert)** · [图解与随堂小测](https://sirizhao.github.io/code-trail/guides/dsa/) · [下载本页分享图](https://raw.githubusercontent.com/SiriZhao/code-trail/6812ab0881e7daeb9a76f94e8ec4bd19dcf0a270/covers/dsa-zh.png)
 
 顺序表可以想成一排连续的格子。**下标**就是每个格子的编号，从 0 开始。现在要在下标 2 插入 7，让 8 和后面的数往右挪。
 

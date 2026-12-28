@@ -4,7 +4,7 @@
 
 <a href="https://sirizhao.github.io/code-trail/?lang=zh#/plans/first-week?language=python"><img src="https://raw.githubusercontent.com/SiriZhao/code-trail/6812ab0881e7daeb9a76f94e8ec4bd19dcf0a270/covers/week-zh.png" width="100%" alt="CodeTrail 码途 · 每天先补一行 七天里练输入、判断、循环和列表"></a>
 
-**[打开七天计划](https://sirizhao.github.io/code-trail/?lang=zh#/plans/first-week?language=python)** · [下载本页分享图](https://raw.githubusercontent.com/SiriZhao/code-trail/6812ab0881e7daeb9a76f94e8ec4bd19dcf0a270/covers/week-zh.png)
+**[打开七天计划](https://sirizhao.github.io/code-trail/?lang=zh#/plans/first-week?language=python)** · [图解与随堂小测](https://sirizhao.github.io/code-trail/guides/week/) · [下载本页分享图](https://raw.githubusercontent.com/SiriZhao/code-trail/6812ab0881e7daeb9a76f94e8ec4bd19dcf0a270/covers/week-zh.png)
 
 打开[编程第一周](https://sirizhao.github.io/code-trail/?lang=zh#/plans/first-week?language=python)，确认练习语言显示 Python，点 **开始计划**。每天有一节讲解、一道补全和两道编程题。把一整天拆开来做也可以。
 

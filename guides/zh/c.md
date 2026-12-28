@@ -4,7 +4,7 @@
 
 <a href="https://sirizhao.github.io/code-trail/?lang=zh#/practice/orig-hello-world"><img src="https://raw.githubusercontent.com/SiriZhao/code-trail/6812ab0881e7daeb9a76f94e8ec4bd19dcf0a270/covers/c-zh.png" width="100%" alt="CodeTrail 码途 · 第 9 个字符，差在哪？ 学会看提示，再独立做一道加法"></a>
 
-**[做第一道 C 题](https://sirizhao.github.io/code-trail/?lang=zh#/practice/orig-hello-world)** · [下载本页分享图](https://raw.githubusercontent.com/SiriZhao/code-trail/6812ab0881e7daeb9a76f94e8ec4bd19dcf0a270/covers/c-zh.png)
+**[做第一道 C 题](https://sirizhao.github.io/code-trail/?lang=zh#/practice/orig-hello-world)** · [图解与随堂小测](https://sirizhao.github.io/code-trail/guides/c/) · [下载本页分享图](https://raw.githubusercontent.com/SiriZhao/code-trail/6812ab0881e7daeb9a76f94e8ec4bd19dcf0a270/covers/c-zh.png)
 
 在课程里，你可以让电脑说任何话。练习题则有具体要求。先读题面上的**输出**，看清楚要显示的内容，再动代码。
 

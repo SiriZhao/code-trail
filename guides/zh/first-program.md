@@ -4,7 +4,7 @@
 
 <a href="https://sirizhao.github.io/code-trail/?lang=zh#/courses/chapter-1"><img src="https://raw.githubusercontent.com/SiriZhao/code-trail/6812ab0881e7daeb9a76f94e8ec4bd19dcf0a270/covers/first-program-zh.png" width="100%" alt="CodeTrail 码途 · 两句话，怎么变一行？ 运行你的第一段 C 语言程序"></a>
 
-**[运行第一课](https://sirizhao.github.io/code-trail/?lang=zh#/courses/chapter-1)** · [下载本页分享图](https://raw.githubusercontent.com/SiriZhao/code-trail/6812ab0881e7daeb9a76f94e8ec4bd19dcf0a270/covers/first-program-zh.png)
+**[运行第一课](https://sirizhao.github.io/code-trail/?lang=zh#/courses/chapter-1)** · [图解与随堂小测](https://sirizhao.github.io/code-trail/guides/first-program/) · [下载本页分享图](https://raw.githubusercontent.com/SiriZhao/code-trail/6812ab0881e7daeb9a76f94e8ec4bd19dcf0a270/covers/first-program-zh.png)
 
 第一次遇到一整屏符号，先只看双引号里的词。你可以亲手改掉它，出错了也能还原。
 

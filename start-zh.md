@@ -1,8 +1,10 @@
 # 十分钟，给零分留个位置
 
-[码途首页](https://github.com/SiriZhao/code-trail) · [打开学习台](https://sirizhao.github.io/code-trail/?lang=zh) · [选课与选卷](https://github.com/SiriZhao/code-trail/blob/showcase/subjects-zh.md) · [English](https://github.com/SiriZhao/code-trail/blob/showcase/start-en.md)
+[码途首页](https://github.com/SiriZhao/code-trail) · [打开学习台](https://sirizhao.github.io/code-trail/?lang=zh) · [选课与选卷](https://github.com/SiriZhao/code-trail/blob/showcase/subjects-zh.md) · [English](https://github.com/SiriZhao/code-trail/blob/showcase/start-en.md) · [看新手图解](https://sirizhao.github.io/code-trail/guides/) · [做第一课小测](https://sirizhao.github.io/code-trail/guides/first-program/#try)
 
 **第一次来？** [先改一句问候](https://github.com/SiriZhao/code-trail/blob/showcase/guides/zh/first-program.md) · [按目标选课](https://github.com/SiriZhao/code-trail/blob/showcase/guides/zh/choose.md) · [41 科自测卡](https://github.com/SiriZhao/code-trail/blob/showcase/cards-zh.md) · [下载实验册](https://raw.githubusercontent.com/SiriZhao/code-trail/6812ab0881e7daeb9a76f94e8ec4bd19dcf0a270/tutorial/first-lab-zh.pdf)
+
+[下载 40 页图解手册](https://raw.githubusercontent.com/SiriZhao/code-trail/ac3dd7ab8780e82cf78283f901b9cd501abbf7ba/handbooks/codetrail-handbook-zh.pdf) · [翻看样页](https://github.com/SiriZhao/code-trail/blob/showcase/handbooks/README.md)　在手册第 3 页选主题，第 38–39 页核对小测答案。
 
 正考 63 分，补考 0 分。登记时要用最新一次有记录的成绩。**如果程序给出了 63 分，错在哪儿？** 打开浏览器，跟着下面四步查明原因。每一步都可以单独练。
 

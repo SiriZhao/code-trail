@@ -4,7 +4,7 @@
 
 <a href="https://sirizhao.github.io/code-trail/?lang=en#/practice/python-read-1"><img src="https://raw.githubusercontent.com/SiriZhao/code-trail/6812ab0881e7daeb9a76f94e8ec4bd19dcf0a270/covers/python-en.png" width="100%" alt="CodeTrail · Why did only one pass? Try a bus ride, a list and a sum."></a>
 
-**[Start with one blank](https://sirizhao.github.io/code-trail/?lang=en#/practice/python-read-1)** · [Download this image](https://raw.githubusercontent.com/SiriZhao/code-trail/6812ab0881e7daeb9a76f94e8ec4bd19dcf0a270/covers/python-en.png)
+**[Start with one blank](https://sirizhao.github.io/code-trail/?lang=en#/practice/python-read-1)** · [Read and check yourself](https://sirizhao.github.io/code-trail/guides/en/python/) · [Download this image](https://raw.githubusercontent.com/SiriZhao/code-trail/6812ab0881e7daeb9a76f94e8ec4bd19dcf0a270/covers/python-en.png)
 
 These two exercises fit together. First, turn one line of text into two numbers. Next, use them in a calculation. You can finish the first exercise on a phone without typing.
 

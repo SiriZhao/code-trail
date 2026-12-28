@@ -4,7 +4,7 @@
 
 <a href="https://sirizhao.github.io/code-trail/?lang=en#/practice/cpp-join"><img src="https://raw.githubusercontent.com/SiriZhao/code-trail/6812ab0881e7daeb9a76f94e8ec4bd19dcf0a270/covers/cpp-en.png" width="100%" alt="CodeTrail · Did the value change? Add two values, then try a reference."></a>
 
-**[Try C++](https://sirizhao.github.io/code-trail/?lang=en#/practice/cpp-join)** · [Download this image](https://raw.githubusercontent.com/SiriZhao/code-trail/6812ab0881e7daeb9a76f94e8ec4bd19dcf0a270/covers/cpp-en.png)
+**[Try C++](https://sirizhao.github.io/code-trail/?lang=en#/practice/cpp-join)** · [Read and check yourself](https://sirizhao.github.io/code-trail/guides/en/cpp/) · [Download this image](https://raw.githubusercontent.com/SiriZhao/code-trail/6812ab0881e7daeb9a76f94e8ec4bd19dcf0a270/covers/cpp-en.png)
 
 Use two numbers to learn what an **index** does. Then find out whether a loop actually changes the values it visits. Both activities work in your browser.
 

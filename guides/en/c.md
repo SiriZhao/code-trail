@@ -4,7 +4,7 @@
 
 <a href="https://sirizhao.github.io/code-trail/?lang=en#/practice/orig-hello-world"><img src="https://raw.githubusercontent.com/SiriZhao/code-trail/6812ab0881e7daeb9a76f94e8ec4bd19dcf0a270/covers/c-en.png" width="100%" alt="CodeTrail · Spot the first mismatch Read the feedback. Try a sum."></a>
 
-**[Try the C problem](https://sirizhao.github.io/code-trail/?lang=en#/practice/orig-hello-world)** · [Download this image](https://raw.githubusercontent.com/SiriZhao/code-trail/6812ab0881e7daeb9a76f94e8ec4bd19dcf0a270/covers/c-en.png)
+**[Try the C problem](https://sirizhao.github.io/code-trail/?lang=en#/practice/orig-hello-world)** · [Read and check yourself](https://sirizhao.github.io/code-trail/guides/en/c/) · [Download this image](https://raw.githubusercontent.com/SiriZhao/code-trail/6812ab0881e7daeb9a76f94e8ec4bd19dcf0a270/covers/c-en.png)
 
 In a lesson, the computer can say anything you want. An exercise asks for a particular result. Read the **Output** section first so you know what the program should display.
 

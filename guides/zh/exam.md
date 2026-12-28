@@ -4,7 +4,7 @@
 
 <a href="https://sirizhao.github.io/code-trail/?lang=zh#/exams/dsa?paper=dsa.mid-a"><img src="https://raw.githubusercontent.com/SiriZhao/code-trail/6812ab0881e7daeb9a76f94e8ec4bd19dcf0a270/covers/exam-zh.png" width="100%" alt="CodeTrail 码途 · 考前先做一套卷 从选卷到查分，跟着一次实测练习"></a>
 
-**[查看期中 A 卷](https://sirizhao.github.io/code-trail/?lang=zh#/exams/dsa?paper=dsa.mid-a)** · [下载本页分享图](https://raw.githubusercontent.com/SiriZhao/code-trail/6812ab0881e7daeb9a76f94e8ec4bd19dcf0a270/covers/exam-zh.png)
+**[查看期中 A 卷](https://sirizhao.github.io/code-trail/?lang=zh#/exams/dsa?paper=dsa.mid-a)** · [图解与随堂小测](https://sirizhao.github.io/code-trail/guides/exam/) · [下载本页分享图](https://raw.githubusercontent.com/SiriZhao/code-trail/6812ab0881e7daeb9a76f94e8ec4bd19dcf0a270/covers/exam-zh.png)
 
 [按科查看 166 套模拟卷](https://github.com/SiriZhao/code-trail/blob/showcase/subjects-zh.md)。先选正在学的科目。Python 期中 A 卷有 8 题，可以计时 60 分钟。这里跟着**数据结构期中 A 卷**走一遍，看看只答对一个小步骤也能得到的分数。
 

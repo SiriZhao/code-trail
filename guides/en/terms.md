@@ -4,7 +4,7 @@
 
 <a href="https://sirizhao.github.io/code-trail/?lang=en#/courses/chapter-1"><img src="https://raw.githubusercontent.com/SiriZhao/code-trail/6812ab0881e7daeb9a76f94e8ec4bd19dcf0a270/covers/terms-en.png" width="100%" alt="CodeTrail · What is a test case? Match the words to a real exercise."></a>
 
-**[See the lesson](https://sirizhao.github.io/code-trail/?lang=en#/courses/chapter-1)** · [Download this image](https://raw.githubusercontent.com/SiriZhao/code-trail/6812ab0881e7daeb9a76f94e8ec4bd19dcf0a270/covers/terms-en.png)
+**[See the lesson](https://sirizhao.github.io/code-trail/?lang=en#/courses/chapter-1)** · [Read and check yourself](https://sirizhao.github.io/code-trail/guides/en/terms/) · [Download this image](https://raw.githubusercontent.com/SiriZhao/code-trail/6812ab0881e7daeb9a76f94e8ec4bd19dcf0a270/covers/terms-en.png)
 
 In [Two stops](https://sirizhao.github.io/code-trail/?lang=en#/practice/python-join), the problem gives you `8 5` and expects `13`. Keep that small story in mind as you read these terms.
 

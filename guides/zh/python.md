@@ -4,7 +4,7 @@
 
 <a href="https://sirizhao.github.io/code-trail/?lang=zh#/practice/python-read-1"><img src="https://raw.githubusercontent.com/SiriZhao/code-trail/6812ab0881e7daeb9a76f94e8ec4bd19dcf0a270/covers/python-zh.png" width="100%" alt="CodeTrail 码途 · 为什么只过了 1 组？ 用两站客流学输入、列表与返回值"></a>
 
-**[先填一个空](https://sirizhao.github.io/code-trail/?lang=zh#/practice/python-read-1)** · [下载本页分享图](https://raw.githubusercontent.com/SiriZhao/code-trail/6812ab0881e7daeb9a76f94e8ec4bd19dcf0a270/covers/python-zh.png)
+**[先填一个空](https://sirizhao.github.io/code-trail/?lang=zh#/practice/python-read-1)** · [图解与随堂小测](https://sirizhao.github.io/code-trail/guides/python/) · [下载本页分享图](https://raw.githubusercontent.com/SiriZhao/code-trail/6812ab0881e7daeb9a76f94e8ec4bd19dcf0a270/covers/python-zh.png)
 
 这两道题练的是同一件事。先把一行文字变成两个数，再让计算机用这两个数做事。你可以只用手机完成第一道。
 

@@ -4,7 +4,7 @@
 
 <a href="https://sirizhao.github.io/code-trail/?lang=zh#/courses/chapter-1"><img src="https://raw.githubusercontent.com/SiriZhao/code-trail/6812ab0881e7daeb9a76f94e8ec4bd19dcf0a270/covers/terms-zh.png" width="100%" alt="CodeTrail 码途 · 什么叫样例通过？ 用同一道题，读懂常见按钮和术语"></a>
 
-**[对照第一课](https://sirizhao.github.io/code-trail/?lang=zh#/courses/chapter-1)** · [下载本页分享图](https://raw.githubusercontent.com/SiriZhao/code-trail/6812ab0881e7daeb9a76f94e8ec4bd19dcf0a270/covers/terms-zh.png)
+**[对照第一课](https://sirizhao.github.io/code-trail/?lang=zh#/courses/chapter-1)** · [图解与随堂小测](https://sirizhao.github.io/code-trail/guides/terms/) · [下载本页分享图](https://raw.githubusercontent.com/SiriZhao/code-trail/6812ab0881e7daeb9a76f94e8ec4bd19dcf0a270/covers/terms-zh.png)
 
 在[两站客流](https://sirizhao.github.io/code-trail/?lang=zh#/practice/python-join)里，题目给你两个数 `8 5`，希望得到 `13`。先想象自己正在解释这件事，再看术语。
 

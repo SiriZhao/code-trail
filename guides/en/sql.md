@@ -4,7 +4,7 @@
 
 <a href="https://sirizhao.github.io/code-trail/?lang=en#/practice/sql-roster"><img src="https://raw.githubusercontent.com/SiriZhao/code-trail/6812ab0881e7daeb9a76f94e8ec4bd19dcf0a270/covers/sql-en.png" width="100%" alt="CodeTrail · Who comes first? Order a query by student ID."></a>
 
-**[Query the roster](https://sirizhao.github.io/code-trail/?lang=en#/practice/sql-roster)** · [Download this image](https://raw.githubusercontent.com/SiriZhao/code-trail/6812ab0881e7daeb9a76f94e8ec4bd19dcf0a270/covers/sql-en.png)
+**[Query the roster](https://sirizhao.github.io/code-trail/?lang=en#/practice/sql-roster)** · [Read and check yourself](https://sirizhao.github.io/code-trail/guides/en/sql/) · [Download this image](https://raw.githubusercontent.com/SiriZhao/code-trail/6812ab0881e7daeb9a76f94e8ec4bd19dcf0a270/covers/sql-en.png)
 
 SQL asks questions about tables. Imagine a class list with one student per row and one kind of information per column. This time you need IDs and names, in increasing ID order.
 

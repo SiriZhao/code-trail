@@ -4,7 +4,7 @@
 
 <a href="https://sirizhao.github.io/code-trail/?lang=en#/exams/dsa?task=pen-dsa-insert"><img src="https://raw.githubusercontent.com/SiriZhao/code-trail/6812ab0881e7daeb9a76f94e8ec4bd19dcf0a270/covers/dsa-en.png" width="100%" alt="CodeTrail · Why only 7 out of 10? Trace an insertion and find the lost points."></a>
 
-**[Trace the insertion](https://sirizhao.github.io/code-trail/?lang=en#/exams/dsa?task=pen-dsa-insert)** · [Download this image](https://raw.githubusercontent.com/SiriZhao/code-trail/6812ab0881e7daeb9a76f94e8ec4bd19dcf0a270/covers/dsa-en.png)
+**[Trace the insertion](https://sirizhao.github.io/code-trail/?lang=en#/exams/dsa?task=pen-dsa-insert)** · [Read and check yourself](https://sirizhao.github.io/code-trail/guides/en/dsa/) · [Download this image](https://raw.githubusercontent.com/SiriZhao/code-trail/6812ab0881e7daeb9a76f94e8ec4bd19dcf0a270/covers/dsa-en.png)
 
 Picture an array as a row of boxes. An **index** is the number on a box, starting at zero. Insert 7 at index 2. That means making room where 8 sits now.
 

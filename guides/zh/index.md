@@ -4,7 +4,9 @@
 
 <a href="https://sirizhao.github.io/code-trail/learn/"><img src="https://raw.githubusercontent.com/SiriZhao/code-trail/6812ab0881e7daeb9a76f94e8ec4bd19dcf0a270/covers/index-zh.png" width="100%" alt="CodeTrail 码途 · 第一行代码，写什么？ 跑一个示例，再试一道小题"></a>
 
-**[选一门课](https://sirizhao.github.io/code-trail/learn/)** · [下载本页分享图](https://raw.githubusercontent.com/SiriZhao/code-trail/6812ab0881e7daeb9a76f94e8ec4bd19dcf0a270/covers/index-zh.png)
+**[选一门课](https://sirizhao.github.io/code-trail/learn/)** · [图解与随堂小测](https://sirizhao.github.io/code-trail/guides/) · [下载本页分享图](https://raw.githubusercontent.com/SiriZhao/code-trail/6812ab0881e7daeb9a76f94e8ec4bd19dcf0a270/covers/index-zh.png)
+
+[下载 40 页图解手册](https://raw.githubusercontent.com/SiriZhao/code-trail/ac3dd7ab8780e82cf78283f901b9cd501abbf7ba/handbooks/codetrail-handbook-zh.pdf) · [翻看样页](https://github.com/SiriZhao/code-trail/blob/showcase/handbooks/README.md)　按页练习，一次只印一讲。第 6–7 页改一句 C 语言问候，第 10–11 页做 Python 填空。
 
 打开题目后，最有用的第一步往往是先在纸上写下一个答案。接下来再让电脑跑一遍。两次结果不一样的地方，就是今天值得学的那一小步。
 

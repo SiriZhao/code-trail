@@ -4,7 +4,7 @@
 
 <a href="https://sirizhao.github.io/code-trail/?lang=en#/settings"><img src="https://raw.githubusercontent.com/SiriZhao/code-trail/6812ab0881e7daeb9a76f94e8ec4bd19dcf0a270/covers/mobile-en.png" width="100%" alt="CodeTrail · Take your work along Find the input box and keep your drafts."></a>
 
-**[Open settings](https://sirizhao.github.io/code-trail/?lang=en#/settings)** · [Download this image](https://raw.githubusercontent.com/SiriZhao/code-trail/6812ab0881e7daeb9a76f94e8ec4bd19dcf0a270/covers/mobile-en.png)
+**[Open settings](https://sirizhao.github.io/code-trail/?lang=en#/settings)** · [Read and check yourself](https://sirizhao.github.io/code-trail/guides/en/mobile/) · [Download this image](https://raw.githubusercontent.com/SiriZhao/code-trail/6812ab0881e7daeb9a76f94e8ec4bd19dcf0a270/covers/mobile-en.png)
 
 Open [the first C problem](https://sirizhao.github.io/code-trail/?lang=en#/practice/orig-hello-world) on your phone. The problem, editor and feedback have their own tabs. If the editor seems to be missing, look for **Code** at the top.
 

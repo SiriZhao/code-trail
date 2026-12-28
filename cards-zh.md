@@ -6,6 +6,9 @@
 
 **[整套中文资料 ZIP](https://raw.githubusercontent.com/SiriZhao/code-trail/6812ab0881e7daeb9a76f94e8ec4bd19dcf0a270/kits/codetrail-starter-zh.zip)** · [一张 A4 剪六张卡](https://raw.githubusercontent.com/SiriZhao/code-trail/5801e40c31352136bc70ffd2e2fa5865a9e8caa3/media/cards-zh.pdf) · [课堂玩法](https://github.com/SiriZhao/code-trail/blob/showcase/guides/zh/teach.md)
 
+**[打印 60 张随堂题卡](https://raw.githubusercontent.com/SiriZhao/code-trail/ac3dd7ab8780e82cf78283f901b9cd501abbf7ba/handbooks/codetrail-class-cards-zh.pdf)** · [先看第 1 页](https://raw.githubusercontent.com/SiriZhao/code-trail/ac3dd7ab8780e82cf78283f901b9cd501abbf7ba/handbooks/codetrail-class-cards-zh.png)<br>
+每页四张。先用前 18 张练入门方法，第 19 到 59 张可以按科目挑。最后一张帮你选下一门课。
+
 <p align="center"><a href="https://sirizhao.github.io/code-trail/learn/python/"><img src="https://raw.githubusercontent.com/SiriZhao/code-trail/6812ab0881e7daeb9a76f94e8ec4bd19dcf0a270/cards/zh/python-zh.png" width="31%" alt="Python · 保留零分的判断"></a> <a href="https://sirizhao.github.io/code-trail/learn/dsa/"><img src="https://raw.githubusercontent.com/SiriZhao/code-trail/6812ab0881e7daeb9a76f94e8ec4bd19dcf0a270/cards/zh/dsa-zh.png" width="31%" alt="数据结构与算法 · 顺序表插入要挪几次"></a> <a href="https://sirizhao.github.io/code-trail/learn/sql/"><img src="https://raw.githubusercontent.com/SiriZhao/code-trail/6812ab0881e7daeb9a76f94e8ec4bd19dcf0a270/cards/zh/sql-zh.png" width="31%" alt="SQL 数据库 · 左连接保留下来的零次提交"></a></p>
 
 图里依次是 [Python](https://sirizhao.github.io/code-trail/learn/python/)、[数据结构](https://sirizhao.github.io/code-trail/learn/dsa/) 和 [SQL](https://sirizhao.github.io/code-trail/learn/sql/)。在手机上可从下方的列表打开单张大图。

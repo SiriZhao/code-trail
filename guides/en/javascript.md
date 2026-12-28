@@ -4,7 +4,7 @@
 
 <a href="https://sirizhao.github.io/code-trail/?lang=en#/practice/javascript-join"><img src="https://raw.githubusercontent.com/SiriZhao/code-trail/6812ab0881e7daeb9a76f94e8ec4bd19dcf0a270/covers/javascript-en.png" width="100%" alt="CodeTrail · Does zero count? Add two counts, then test a fallback."></a>
 
-**[Add two counts](https://sirizhao.github.io/code-trail/?lang=en#/practice/javascript-join)** · [Download this image](https://raw.githubusercontent.com/SiriZhao/code-trail/6812ab0881e7daeb9a76f94e8ec4bd19dcf0a270/covers/javascript-en.png)
+**[Add two counts](https://sirizhao.github.io/code-trail/?lang=en#/practice/javascript-join)** · [Read and check yourself](https://sirizhao.github.io/code-trail/guides/en/javascript/) · [Download this image](https://raw.githubusercontent.com/SiriZhao/code-trail/6812ab0881e7daeb9a76f94e8ec4bd19dcf0a270/covers/javascript-en.png)
 
 Start with a zero everyone agrees on. Then try a zero that’s easy to misinterpret.
 

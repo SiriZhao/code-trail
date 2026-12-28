@@ -4,7 +4,7 @@
 
 <a href="https://sirizhao.github.io/code-trail/?lang=en#/practice/orig-sum-two-integers"><img src="https://raw.githubusercontent.com/SiriZhao/code-trail/6812ab0881e7daeb9a76f94e8ec4bd19dcf0a270/covers/debugging-en.png" width="100%" alt="CodeTrail · Where is the error? Find the first difference in a tiny test."></a>
 
-**[Debug a sum](https://sirizhao.github.io/code-trail/?lang=en#/practice/orig-sum-two-integers)** · [Download this image](https://raw.githubusercontent.com/SiriZhao/code-trail/6812ab0881e7daeb9a76f94e8ec4bd19dcf0a270/covers/debugging-en.png)
+**[Debug a sum](https://sirizhao.github.io/code-trail/?lang=en#/practice/orig-sum-two-integers)** · [Read and check yourself](https://sirizhao.github.io/code-trail/guides/en/debugging/) · [Download this image](https://raw.githubusercontent.com/SiriZhao/code-trail/6812ab0881e7daeb9a76f94e8ec4bd19dcf0a270/covers/debugging-en.png)
 
 Before rewriting a whole program, keep the first error message and one input that brings it back. Change one thing and test with the same input.
 

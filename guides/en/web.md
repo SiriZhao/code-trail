@@ -4,7 +4,7 @@
 
 <a href="https://sirizhao.github.io/code-trail/?lang=en#/practice/html-lab-journal"><img src="https://raw.githubusercontent.com/SiriZhao/code-trail/6812ab0881e7daeb9a76f94e8ec4bd19dcf0a270/covers/web-en.png" width="100%" alt="CodeTrail · Build a tiny web page Add a heading, a paragraph and stripes."></a>
 
-**[Make a journal](https://sirizhao.github.io/code-trail/?lang=en#/practice/html-lab-journal)** · [Download this image](https://raw.githubusercontent.com/SiriZhao/code-trail/6812ab0881e7daeb9a76f94e8ec4bd19dcf0a270/covers/web-en.png)
+**[Make a journal](https://sirizhao.github.io/code-trail/?lang=en#/practice/html-lab-journal)** · [Read and check yourself](https://sirizhao.github.io/code-trail/guides/en/web/) · [Download this image](https://raw.githubusercontent.com/SiriZhao/code-trail/6812ab0881e7daeb9a76f94e8ec4bd19dcf0a270/covers/web-en.png)
 
 If you want to build something you can see straight away, try these two web labs. HTML tells the browser what each piece of text means. CSS controls how it looks.
 

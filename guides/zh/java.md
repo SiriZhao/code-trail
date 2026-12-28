@@ -4,7 +4,7 @@
 
 <a href="https://sirizhao.github.io/code-trail/learn/java/"><img src="https://raw.githubusercontent.com/SiriZhao/code-trail/6812ab0881e7daeb9a76f94e8ec4bd19dcf0a270/covers/java-zh.png" width="100%" alt="CodeTrail 码途 · 删掉的是 1 还是 7？ 在纸上追踪两次删除，逐行验证"></a>
 
-**[打开 Java 自测](https://sirizhao.github.io/code-trail/learn/java/)** · [下载本页分享图](https://raw.githubusercontent.com/SiriZhao/code-trail/6812ab0881e7daeb9a76f94e8ec4bd19dcf0a270/covers/java-zh.png)
+**[打开 Java 自测](https://sirizhao.github.io/code-trail/learn/java/)** · [图解与随堂小测](https://sirizhao.github.io/code-trail/guides/java/) · [下载本页分享图](https://raw.githubusercontent.com/SiriZhao/code-trail/6812ab0881e7daeb9a76f94e8ec4bd19dcf0a270/covers/java-zh.png)
 
 在纸上写下四个数 `1 7 9 1`，再给它们编上从 0 开始的号码。今天只追踪两次删除。**打开题卡就能做，不需要发送程序。**
 

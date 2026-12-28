@@ -4,7 +4,7 @@
 
 <a href="https://sirizhao.github.io/code-trail/?lang=zh#/practice/javascript-join"><img src="https://raw.githubusercontent.com/SiriZhao/code-trail/6812ab0881e7daeb9a76f94e8ec4bd19dcf0a270/covers/javascript-zh.png" width="100%" alt="CodeTrail 码途 · 零分和缺考一样吗？ 先练数组求和，再比较两种默认值"></a>
 
-**[练习数组求和](https://sirizhao.github.io/code-trail/?lang=zh#/practice/javascript-join)** · [下载本页分享图](https://raw.githubusercontent.com/SiriZhao/code-trail/6812ab0881e7daeb9a76f94e8ec4bd19dcf0a270/covers/javascript-zh.png)
+**[练习数组求和](https://sirizhao.github.io/code-trail/?lang=zh#/practice/javascript-join)** · [图解与随堂小测](https://sirizhao.github.io/code-trail/guides/javascript/) · [下载本页分享图](https://raw.githubusercontent.com/SiriZhao/code-trail/6812ab0881e7daeb9a76f94e8ec4bd19dcf0a270/covers/javascript-zh.png)
 
 先试一个没有歧义的 0，再遇到一个容易被误解的 0。
 

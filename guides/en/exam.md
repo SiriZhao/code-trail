@@ -4,7 +4,7 @@
 
 <a href="https://sirizhao.github.io/code-trail/?lang=en#/exams/dsa?paper=dsa.mid-a"><img src="https://raw.githubusercontent.com/SiriZhao/code-trail/6812ab0881e7daeb9a76f94e8ec4bd19dcf0a270/covers/exam-en.png" width="100%" alt="CodeTrail · Rehearse exam day Try the timer, submit and review."></a>
 
-**[Preview Midterm A](https://sirizhao.github.io/code-trail/?lang=en#/exams/dsa?paper=dsa.mid-a)** · [Download this image](https://raw.githubusercontent.com/SiriZhao/code-trail/6812ab0881e7daeb9a76f94e8ec4bd19dcf0a270/covers/exam-en.png)
+**[Preview Midterm A](https://sirizhao.github.io/code-trail/?lang=en#/exams/dsa?paper=dsa.mid-a)** · [Read and check yourself](https://sirizhao.github.io/code-trail/guides/en/exam/) · [Download this image](https://raw.githubusercontent.com/SiriZhao/code-trail/6812ab0881e7daeb9a76f94e8ec4bd19dcf0a270/covers/exam-en.png)
 
 [Browse all 166 papers by subject](https://github.com/SiriZhao/code-trail/blob/showcase/subjects-en.md). Python Midterm A offers eight problems and a 60-minute timer. For this walkthrough, pick **Data structures Midterm A** to see how a single correct step earns credit.
 

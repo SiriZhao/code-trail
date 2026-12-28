@@ -4,7 +4,7 @@
 
 <a href="https://sirizhao.github.io/code-trail/?lang=zh#/settings"><img src="https://raw.githubusercontent.com/SiriZhao/code-trail/6812ab0881e7daeb9a76f94e8ec4bd19dcf0a270/covers/mobile-zh.png" width="100%" alt="CodeTrail 码途 · 换台电脑，接着练 在手机找输入框，把草稿带回电脑"></a>
 
-**[打开设置](https://sirizhao.github.io/code-trail/?lang=zh#/settings)** · [下载本页分享图](https://raw.githubusercontent.com/SiriZhao/code-trail/6812ab0881e7daeb9a76f94e8ec4bd19dcf0a270/covers/mobile-zh.png)
+**[打开设置](https://sirizhao.github.io/code-trail/?lang=zh#/settings)** · [图解与随堂小测](https://sirizhao.github.io/code-trail/guides/mobile/) · [下载本页分享图](https://raw.githubusercontent.com/SiriZhao/code-trail/6812ab0881e7daeb9a76f94e8ec4bd19dcf0a270/covers/mobile-zh.png)
 
 在手机上打开[第一道 C 语言题](https://sirizhao.github.io/code-trail/?lang=zh#/practice/orig-hello-world)。题面、编辑和批改分别放在三个标签里。没有看到代码框时，先抬头找 **代码**。
 

@@ -4,7 +4,10 @@
 
 <a href="https://sirizhao.github.io/code-trail/learn/en/python/"><img src="https://raw.githubusercontent.com/SiriZhao/code-trail/6812ab0881e7daeb9a76f94e8ec4bd19dcf0a270/covers/teach-en.png" width="100%" alt="CodeTrail · Start class with a guess Vote first. Then check the class prediction."></a>
 
-**[Show the quiz](https://sirizhao.github.io/code-trail/learn/en/python/)** · [Download this image](https://raw.githubusercontent.com/SiriZhao/code-trail/6812ab0881e7daeb9a76f94e8ec4bd19dcf0a270/covers/teach-en.png)
+**[Show the quiz](https://sirizhao.github.io/code-trail/learn/en/python/)** · [Read and check yourself](https://sirizhao.github.io/code-trail/guides/en/teach/) · [Download this image](https://raw.githubusercontent.com/SiriZhao/code-trail/6812ab0881e7daeb9a76f94e8ec4bd19dcf0a270/covers/teach-en.png)
+
+**[Print all 60 classroom cards](https://raw.githubusercontent.com/SiriZhao/code-trail/ac3dd7ab8780e82cf78283f901b9cd501abbf7ba/handbooks/codetrail-class-cards-en.pdf)** · [Preview page 1](https://raw.githubusercontent.com/SiriZhao/code-trail/ac3dd7ab8780e82cf78283f901b9cd501abbf7ba/handbooks/codetrail-class-cards-en.png)<br>
+Four cards per sheet. Hand each pair one card. Have both partners write a prediction before scanning. Invite one student to explain which step changed their mind.
 
 These activities work before students have installed programming tools. Project the question or share one device. With no network, print the [lab book](https://raw.githubusercontent.com/SiriZhao/code-trail/6812ab0881e7daeb9a76f94e8ec4bd19dcf0a270/tutorial/first-lab-en.pdf) and [six cut-out cards](https://raw.githubusercontent.com/SiriZhao/code-trail/5801e40c31352136bc70ffd2e2fa5865a9e8caa3/media/cards-en.pdf) ahead of time. Ask everyone to predict the result before anyone presses a button.
 

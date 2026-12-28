@@ -4,7 +4,7 @@
 
 <a href="https://sirizhao.github.io/code-trail/learn/"><img src="https://raw.githubusercontent.com/SiriZhao/code-trail/6812ab0881e7daeb9a76f94e8ec4bd19dcf0a270/covers/choose-zh.png" width="100%" alt="CodeTrail 码途 · 我该从哪门课开始？ 跟着课表走，或从想做的事出发"></a>
 
-**[打开选科页](https://sirizhao.github.io/code-trail/learn/)** · [下载本页分享图](https://raw.githubusercontent.com/SiriZhao/code-trail/6812ab0881e7daeb9a76f94e8ec4bd19dcf0a270/covers/choose-zh.png)
+**[打开选科页](https://sirizhao.github.io/code-trail/learn/)** · [图解与随堂小测](https://sirizhao.github.io/code-trail/guides/choose/) · [下载本页分享图](https://raw.githubusercontent.com/SiriZhao/code-trail/6812ab0881e7daeb9a76f94e8ec4bd19dcf0a270/covers/choose-zh.png)
 
 **老师已经指定了语言，就从那门课开始。** 课上讲的符号和作业要求能对得上，复习会轻松很多。还没有课表，先挑一件你想让电脑帮你做的事。
 

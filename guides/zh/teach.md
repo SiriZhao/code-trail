@@ -4,7 +4,10 @@
 
 <a href="https://sirizhao.github.io/code-trail/learn/python/"><img src="https://raw.githubusercontent.com/SiriZhao/code-trail/6812ab0881e7daeb9a76f94e8ec4bd19dcf0a270/covers/teach-zh.png" width="100%" alt="CodeTrail 码途 · 上课先猜一道题 先投票，再用程序检验全班的想法"></a>
 
-**[投屏自测题](https://sirizhao.github.io/code-trail/learn/python/)** · [下载本页分享图](https://raw.githubusercontent.com/SiriZhao/code-trail/6812ab0881e7daeb9a76f94e8ec4bd19dcf0a270/covers/teach-zh.png)
+**[投屏自测题](https://sirizhao.github.io/code-trail/learn/python/)** · [图解与随堂小测](https://sirizhao.github.io/code-trail/guides/teach/) · [下载本页分享图](https://raw.githubusercontent.com/SiriZhao/code-trail/6812ab0881e7daeb9a76f94e8ec4bd19dcf0a270/covers/teach-zh.png)
+
+**[打印 60 张随堂题卡](https://raw.githubusercontent.com/SiriZhao/code-trail/ac3dd7ab8780e82cf78283f901b9cd501abbf7ba/handbooks/codetrail-class-cards-zh.pdf)** · [先看第 1 页](https://raw.githubusercontent.com/SiriZhao/code-trail/ac3dd7ab8780e82cf78283f901b9cd501abbf7ba/handbooks/codetrail-class-cards-zh.png)<br>
+每页四张。给每组发一张，先让两人分别写下猜想，再扫码验证。请一位同学讲讲哪一步改变了自己的想法。
 
 这两种活动都可以在学生还没装编程软件时开展。有投影就一起看题。只有一台设备时，先用纸笔猜，再由一名同学操作。没有网络时，提前打印[新手手册](https://raw.githubusercontent.com/SiriZhao/code-trail/6812ab0881e7daeb9a76f94e8ec4bd19dcf0a270/tutorial/first-lab-zh.pdf)和[六张剪裁卡](https://raw.githubusercontent.com/SiriZhao/code-trail/5801e40c31352136bc70ffd2e2fa5865a9e8caa3/media/cards-zh.pdf)。
 
