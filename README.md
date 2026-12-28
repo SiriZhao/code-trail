@@ -10,7 +10,9 @@
 
 **CodeTrail 码途** 是给刚学编程的学生用的免费在线刷题平台。在浏览器里读一小节课，改几行代码，马上看运行结果。考前可以做限时模拟卷，弄清楚哪一步丢了分。**免注册，手机和电脑都能用。**
 
-**[写第一段代码](https://sirizhao.github.io/code-trail/?lang=zh#/courses/chapter-1)** · [手机填空](https://sirizhao.github.io/code-trail/?lang=zh#/practice/python-read-1) · [手册 PDF](https://raw.githubusercontent.com/SiriZhao/code-trail/6812ab0881e7daeb9a76f94e8ec4bd19dcf0a270/tutorial/first-lab-zh.pdf)
+**[写第一段代码](https://sirizhao.github.io/code-trail/?lang=zh#/courses/chapter-1)** · [手机填空](https://sirizhao.github.io/code-trail/?lang=zh#/practice/python-read-1) · [新手图解](https://sirizhao.github.io/code-trail/guides/) · [手册 PDF](https://sirizhao.github.io/code-trail/guides/first-lab-zh.pdf)
+
+**[打印 40 页入门手册](https://github.com/SiriZhao/code-trail/blob/showcase/handbooks/README.md)** · [选一张随堂题卡](https://github.com/SiriZhao/code-trail/blob/showcase/cards-zh.md) · [带全班练十分钟](https://github.com/SiriZhao/code-trail/blob/showcase/guides/zh/teach.md)
 
 ## 先让电脑跟你打个招呼
 
@@ -208,7 +210,7 @@ print(x, y)
 | --- | --- | --- |
 | 一张 A4 剪成 6 张随堂自测卡 | [题卡 PDF](https://raw.githubusercontent.com/SiriZhao/code-trail/5801e40c31352136bc70ffd2e2fa5865a9e8caa3/media/cards-zh.pdf) | [Quiz cards](https://raw.githubusercontent.com/SiriZhao/code-trail/5801e40c31352136bc70ffd2e2fa5865a9e8caa3/media/cards-en.pdf) |
 | 41 科各一页，带可点击目录 | [练习册 PDF](https://sirizhao.github.io/code-trail/worksheets/zh.pdf) | [Workbook](https://sirizhao.github.io/code-trail/worksheets/en.pdf) |
-| 166 套空白模拟卷，按科打印 | [中文卷 ZIP](https://github.com/SiriZhao/code-trail/releases/download/v2.2.0-rc.1/code-trail-v2.2.0-rc.1-exams-zh.zip) | [Exams ZIP](https://github.com/SiriZhao/code-trail/releases/download/v2.2.0-rc.1/code-trail-v2.2.0-rc.1-exams-en.zip) |
+| 166 套空白模拟卷，按科打印 | [中文卷 ZIP](https://github.com/SiriZhao/code-trail/releases/download/v2.2.0/code-trail-v2.2.0-exams-zh.zip) | [Exams ZIP](https://github.com/SiriZhao/code-trail/releases/download/v2.2.0/code-trail-v2.2.0-exams-en.zip) |
 
 把[猜输出挑战图](https://raw.githubusercontent.com/SiriZhao/code-trail/5801e40c31352136bc70ffd2e2fa5865a9e8caa3/media/quiz-zh.png)发到班群，或在教室贴一张[选科海报](https://raw.githubusercontent.com/SiriZhao/code-trail/5801e40c31352136bc70ffd2e2fa5865a9e8caa3/media/poster-zh.png)。题卡可以直接点选答案，打印后扫码做题。试卷 ZIP 解压后打开 `index.html` 选卷。
 
@@ -257,9 +259,9 @@ print(x, y)
 **换设备怎么接着练？** 进度保存在当前浏览器。换设备、域名或端口前，在设置里导出记录，再到新环境导入。答案和评分规则可以在浏览器查看，模拟卷用于自测，本机成绩不能证明考试身份。
 
 <details>
-<summary><strong>下载 2.2.0-rc.1 预发行版，在本机打开学习台</strong></summary>
+<summary><strong>下载 2.2.0 正式版，在本机打开学习台</strong></summary>
 
-1. 下载[站点 ZIP](https://github.com/SiriZhao/code-trail/releases/download/v2.2.0-rc.1/code-trail-v2.2.0-rc.1-pages.zip)，用 [SHA256SUMS](https://github.com/SiriZhao/code-trail/blob/main/SHA256SUMS) 核对文件，也可以按[站点清单](https://github.com/SiriZhao/code-trail/releases/download/v2.2.0-rc.1/code-trail-v2.2.0-rc.1-pages.json)逐项验证。
+1. 下载[站点 ZIP](https://github.com/SiriZhao/code-trail/releases/download/v2.2.0/code-trail-v2.2.0-pages.zip)，用 [SHA256SUMS](https://github.com/SiriZhao/code-trail/blob/main/SHA256SUMS) 核对文件，也可以按[站点清单](https://github.com/SiriZhao/code-trail/releases/download/v2.2.0/code-trail-v2.2.0-pages.json)逐项验证。
 2. 解压到空的 `code-trail/` 目录，确认目录下直接有 `index.html`。在它的上一级目录运行 `python -m http.server 8000 --bind 127.0.0.1`。
 3. 打开[本机学习台](http://127.0.0.1:8000/code-trail/)。直接双击 HTML 无法加载模块。GitHub 自动生成的 Source code 压缩包仅含发行说明、校验文件和部署流程。
 
@@ -267,4 +269,4 @@ print(x, y)
 
 此仓库用于产品发行和反馈。完整开发工程在私有仓库维护，浏览器收到的程序和教材仍可查看。旧版 v2.0.0 和 v2.1.0 的既有许可不变。纠错时请附上题号、界面语言、浏览器版本与复现步骤，隐去个人信息。
 
-[预发行版与下载](https://github.com/SiriZhao/code-trail/releases/tag/v2.2.0-rc.1) · [问题反馈](https://github.com/SiriZhao/code-trail/issues) · [反馈指南](https://github.com/SiriZhao/code-trail/blob/main/CONTRIBUTING.md) · [MIT 许可](https://github.com/SiriZhao/code-trail/blob/main/LICENSE) · [第三方声明](https://github.com/SiriZhao/code-trail/blob/main/THIRD_PARTY.txt) · [English](https://github.com/SiriZhao/code-trail/blob/showcase/README.md)
+[正式版与下载](https://github.com/SiriZhao/code-trail/releases/tag/v2.2.0) · [问题反馈](https://github.com/SiriZhao/code-trail/issues) · [反馈指南](https://github.com/SiriZhao/code-trail/blob/main/CONTRIBUTING.md) · [MIT 许可](https://github.com/SiriZhao/code-trail/blob/main/LICENSE) · [第三方声明](https://github.com/SiriZhao/code-trail/blob/main/THIRD_PARTY.txt) · [English](https://github.com/SiriZhao/code-trail/blob/showcase/README.md)

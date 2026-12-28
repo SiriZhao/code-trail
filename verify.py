@@ -16,6 +16,35 @@ from zipfile import ZipFile
 BASE = "https://sirizhao.github.io/code-trail/"
 RELEASES = "https://github.com/SiriZhao/code-trail/releases/download/"
 VERSION = re.compile(r"\d+\.\d+\.\d+(?:-rc\.[1-9]\d*)?")
+# Each public guide has two translations, one local preview per language and
+# only the screenshots listed here. This is a set of names, not a directory grant.
+GUIDES = (
+    "c choose cpp debugging dsa exam first-program java javascript mobile "
+    "python review sql teach terms web week"
+).split()
+SUBJECTS = (
+    "bash c clojure cobol cpp csharp css d dart dsa elixir erlang fortran fsharp "
+    "go groovy haskell html java javascript julia kotlin lisp lua nim objc ocaml "
+    "octave pascal perl php python r ruby rust scala sql swift typescript vb zig"
+).split()
+SCREENSHOTS = (
+    "c-mistake c-problem c-solved c-sum check course-hi course-original cpp-join "
+    "css-lab-campus-stripes graded hello html-lab-journal javascript-join mistakes "
+    "mobile-backup mobile-c-editor mobile-c-mistake mobile-py-run mobile-py-solved "
+    "orig-hello-world py-examples py-run py-solved py-split python-join sql-roster "
+    "steps timer week"
+).split()
+GUIDE_FILES = {"guides/guide.css"}
+for lang, folder in (("zh", "guides/"), ("en", "guides/en/")):
+    GUIDE_FILES.add("guides/first-lab-" + lang + ".pdf")
+    GUIDE_FILES.add(folder + "index.html")
+    GUIDE_FILES.update(folder + k + "/index.html" for k in GUIDES)
+    for stem, keys, ext in (
+        ("images/", SCREENSHOTS, ".webp"),
+        ("share/course-", SUBJECTS, ".png"),
+        ("share/guide-", ["index", *GUIDES], ".png"),
+    ):
+        GUIDE_FILES.update("guides/" + stem + k + "-" + lang + ext for k in keys)
 PATH = re.compile(
     r"assets/(?:(?:c|e|w|Info|esm)-[A-Za-z0-9_-]{8}\.js|r-[A-Za-z0-9_-]{8}\.css)|"
     r"learn/(?:(?:en/)?(?:[a-z]+/)?index\.html|page\.(?:js|css))|"
@@ -103,6 +132,10 @@ def verify(folder, tag, assets, target):
         }
         <= files.keys()
     )
+    if tag != "v2.2.0-rc.1":
+        require(len(GUIDE_FILES) == 215 and GUIDE_FILES <= files.keys())
+    else:
+        require(not (GUIDE_FILES & files.keys()))
     require(not target.exists())
     with ZipFile(archive) as z:
         require(
@@ -113,7 +146,7 @@ def verify(folder, tag, assets, target):
         for m in z.infolist():
             name = m.filename
             require(
-                PATH.fullmatch(name)
+                (name in GUIDE_FILES or PATH.fullmatch(name))
                 and m.orig_filename == name
                 and m.file_size <= 64000000
                 and stat.S_IFMT(m.external_attr >> 16) == stat.S_IFREG
